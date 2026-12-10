@@ -22,7 +22,7 @@ window.IJFA_CONFIG = {
     { key: "train",    icon: "🚃", title: "{電車|でんしゃ}・お{店|みせ}のルール", titleId: "Aturan Kereta & Toko", file: "data_train.js" },
     { key: "garbage",  icon: "🗑️", title: "ゴミの {分|わ}け{方|かた}", titleId: "Cara Memilah Sampah", file: "data_garbage.js" },
     { key: "safety",   icon: "⛑️", title: "{仕事|しごと}の あんぜん", titleId: "Keselamatan Kerja", file: "data_safety.js" },
-    { key: "signs",    icon: "⚠️", title: "ひょうしき・マーク", titleId: "Rambu & Simbol", file: "data_signs.js", soon: true },
+    { key: "signs",    icon: "⚠️", title: "ひょうしき・マーク", titleId: "Rambu & Simbol", file: "data_signs.js" },
     { key: "horenso",  icon: "🗣️", title: "ほうれんそう", titleId: "Lapor, Kabari, Konsultasi", file: "data_horenso.js" },
     { key: "disaster", icon: "🌏", title: "さいがい・びょうき", titleId: "Bencana & Sakit", file: "data_disaster.js" },
     { key: "culture",  icon: "🍱", title: "{食事|しょくじ}・ぶんか", titleId: "Makan & Budaya", file: "data_culture.js" }

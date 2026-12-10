@@ -275,6 +275,7 @@
   function visualHtml(q, isExplain) {
     var img = isExplain ? q.explainImage : q.image;
     if (img) return '<img src="' + esc(img) + '" alt="' + esc(q.imageAlt || "") + '">';
+    if (!isExplain && q.plate) return '<span class="plate">' + esc(q.plate) + '</span>';
     if (!isExplain && q.icon) return '<span class="icon" aria-hidden="true">' + esc(q.icon) + '</span>';
     return "";
   }

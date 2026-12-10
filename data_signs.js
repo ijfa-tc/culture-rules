@@ -1,6 +1,7 @@
 // =====================================================================
 // テーマ「ひょうしき・マーク」の問題データ
-// ・セット1はえらぶ（4つ）、セット2はOK／ダメ、セット3は◎○✖
+// ・セット1はえらぶ（4つ）。答えのボタンは色・絵文字をそろえる（標識の色と同じだと、色合わせだけで当たるため）。
+// ・セット2はOK／ダメ、セット3は◎○✖
 // ・セット3は plate（絵のかわりに、ふりがなのない漢字の札を出す）
 // ・絵は sign_01.jpg〜sign_15.jpg（ChatGPTで作成、600×600）
 // ・ふりがなは {漢字|かんじ} と書く
@@ -22,10 +23,10 @@ window.IJFA_THEMES.signs = {
       titleId: "Warna & Bentuk",
       description: "マークの いみを えらびます。",
       options: [
-        { key: "shinai", label: "しては いけない", labelId: "Dilarang", color: "red", icon: "🚫" },
-        { key: "abunai", label: "あぶない・{気|き}をつける", labelId: "Bahaya / Hati-hati", color: "orange", icon: "⚠️" },
-        { key: "kanarazu", label: "かならず する", labelId: "Wajib dilakukan", color: "blue", icon: "🔵" },
-        { key: "nigeru", label: "にげる・たすける ばしょ", labelId: "Tempat evakuasi / pertolongan", color: "green", icon: "🟩" }
+        { key: "shinai", label: "しては いけない", labelId: "Dilarang", color: "blue" },
+        { key: "abunai", label: "あぶない・{気|き}をつける", labelId: "Bahaya / Hati-hati", color: "blue" },
+        { key: "kanarazu", label: "かならず する", labelId: "Wajib dilakukan", color: "blue" },
+        { key: "nigeru", label: "にげる・たすける ばしょ", labelId: "Tempat evakuasi / pertolongan", color: "blue" }
       ],
       intro: {
         title: "いろと かたちで わかる",

@@ -320,15 +320,17 @@
 
     // 上の大きな表示
     var big = correct ? "せいかい！" : "ざんねん…", small = correct ? "Benar!" : "Salah";
-    if (graded && grade === "best") { big = "◎ いちばん いい！"; small = "Paling baik!"; }
+    if (graded && grade === "best" && !set.find) { big = "◎ いちばん いい！"; small = "Paling baik!"; }
     if (graded && grade === "ok") { big = "○ これも OK"; small = "Ini juga boleh"; }
 
     // 答えの行
     var answerHtml = "";
     if (graded) {
-      var MARK = { best: "◎", ok: "○", ng: "✖" };
+      // set.find（「どこが あぶない？」）では、best が あぶない こうどう、ng が あんぜんな こうどう
+      var MARK = set.find ? { best: "⚠", ok: "○", ng: "⭕" } : { best: "◎", ok: "○", ng: "✖" };
+      var CLS = set.find ? { best: "ng", ok: "ok", ng: "best" } : { best: "best", ok: "ok", ng: "ng" };
       answerHtml = '<ul class="glist">' + q.choices.map(function (c, i) {
-        return '<li class="g-' + c.grade + (i === pickedIndex ? " picked" : "") + '">' +
+        return '<li class="g-' + CLS[c.grade] + (i === pickedIndex ? " picked" : "") + '">' +
           '<span class="gmark">' + MARK[c.grade] + '</span>' +
           '<span class="gbody"><span class="gline">' + rb(c.text) + '</span>' +
           (c.note ? '<span class="gnote">' + rb(c.note) + '</span>' : "") +

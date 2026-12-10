@@ -21,9 +21,9 @@ window.IJFA_CONFIG = {
     { key: "sns",      icon: "📱", title: "スマホ・SNS", titleId: "HP & Media Sosial", file: "data_sns.js" },
     { key: "train",    icon: "🚃", title: "{電車|でんしゃ}・お{店|みせ}のルール", titleId: "Aturan Kereta & Toko", soon: true },
     { key: "garbage",  icon: "🗑️", title: "ゴミの {分|わ}け{方|かた}", titleId: "Cara Memilah Sampah", soon: true },
-    { key: "safety",   icon: "⛑️", title: "{仕事|しごと}の あんぜん", titleId: "Keselamatan Kerja", file: "data_safety.js", soon: true },
+    { key: "safety",   icon: "⛑️", title: "{仕事|しごと}の あんぜん", titleId: "Keselamatan Kerja", file: "data_safety.js" },
     { key: "signs",    icon: "⚠️", title: "ひょうしき・マーク", titleId: "Rambu & Simbol", soon: true },
-    { key: "horenso",  icon: "🗣️", title: "ほうれんそう", titleId: "Lapor, Kabari, Konsultasi", file: "data_horenso.js", soon: true },
+    { key: "horenso",  icon: "🗣️", title: "ほうれんそう", titleId: "Lapor, Kabari, Konsultasi", file: "data_horenso.js" },
     { key: "disaster", icon: "🌏", title: "さいがい・びょうき", titleId: "Bencana & Sakit", soon: true },
     { key: "culture",  icon: "🍱", title: "{食事|しょくじ}・ぶんか", titleId: "Makan & Budaya", soon: true }
   ]

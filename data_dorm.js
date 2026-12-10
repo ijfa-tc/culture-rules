@@ -150,13 +150,13 @@ window.IJFA_THEMES.dorm = {
         },
         {
           id: "dorm-k11", icon: "🗑️📅",
-          text: "ゴミを、きまった {曜日|ようび}の {朝|あさ}に、きまった {場所|ばしょ}に {出|だ}します。",
-          textId: "Membuang sampah pada pagi hari sesuai jadwal, di tempat yang ditentukan.",
+          text: "ゴミを、きまった {日|ひ}の、きまった {時間|じかん}に、きまった {場所|ばしょ}に {出|だ}します。",
+          textId: "Membuang sampah pada hari, jam, dan tempat yang ditentukan.",
           answer: "ok", tag: null,
           explain: [
-            ["ポイント", "{前|まえ}の {夜|よる}に {出|だ}すと、カラスや ねこが ちらかします。ちがう {日|ひ}に {出|だ}すと、もって いって もらえません。"]
+            ["ポイント", "きまった {時間|じかん}より {早|はや}く {出|だ}すと、カラスや ねこが ちらかします。ちがう {日|ひ}に {出|だ}すと、もって いって もらえません。{朝|あさ}に {出|だ}す {市|し}も、{夜|よる}に {出|だ}す {市|し}も あります。"]
           ],
-          explainId: "Jika dibuang malam sebelumnya, sampah diacak-acak gagak atau kucing. Jika salah hari, sampah tidak diangkut.",
+          explainId: "Jika dibuang lebih awal dari jam yang ditentukan, sampah diacak-acak gagak atau kucing. Jika salah hari, sampah tidak diangkut. Ada kota yang membuang sampah pagi hari, ada juga yang malam hari.",
           teacherNote: "分け方・曜日・時間は地域で違う。"
         }
       ]

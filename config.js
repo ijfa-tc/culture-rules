@@ -25,6 +25,6 @@ window.IJFA_CONFIG = {
     { key: "signs",    icon: "⚠️", title: "ひょうしき・マーク", titleId: "Rambu & Simbol", soon: true },
     { key: "horenso",  icon: "🗣️", title: "ほうれんそう", titleId: "Lapor, Kabari, Konsultasi", file: "data_horenso.js" },
     { key: "disaster", icon: "🌏", title: "さいがい・びょうき", titleId: "Bencana & Sakit", soon: true },
-    { key: "culture",  icon: "🍱", title: "{食事|しょくじ}・ぶんか", titleId: "Makan & Budaya", soon: true }
+    { key: "culture",  icon: "🍱", title: "{食事|しょくじ}・ぶんか", titleId: "Makan & Budaya", file: "data_culture.js", soon: true }
   ]
 };

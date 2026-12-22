@@ -3,6 +3,7 @@
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・セット4「どこが あぶない？」は find: true。choices の grade は
 //   あぶない こうどう＝"best"（せいかい）、あんぜんな こうどう＝"ng"
+// ・セット1の絵は safe_s01.jpg〜safe_s16.jpg（ChatGPTで作成、900×600）
 // ・ふりがなは {漢字|かんじ} と書く
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // ・元の案：claude/quiz_draft_safety_v1.md（v2）
@@ -23,7 +24,7 @@ window.IJFA_THEMES.safety = {
       description: "OKですか、ダメですか。よく {読|よ}んで、{考|かんが}えます。",
       questions: [
         {
-          id: "safe-s01", icon: "⚙️👋",
+          id: "safe-s01", image: "safe_s01.jpg", imageAlt: "止まりかけのきかいに手を入れようとする人",
           text: "きかいに {物|もの}が つまりました。{止|と}める ボタンを おしました。すぐに {手|て}を {入|い}れて、とります。",
           textId: "Ada barang tersangkut di mesin. Sudah menekan tombol stop, lalu langsung memasukkan tangan untuk mengambilnya.",
           answer: "dame", tag: "danger",
@@ -35,7 +36,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "清掃・点検・修理・調整で危険があるときは、原則として運転を止め、再起動を防ぐ措置が必要（労働安全衛生規則107・108条）。電源を切っても刃の惰性回転などが残ることがある。方法（電源を切る・鍵・表示）は機械と会社による。"
         },
         {
-          id: "safe-s02", icon: "⚙️👀",
+          id: "safe-s02", image: "safe_s02.jpg", imageAlt: "止まったきかいのスイッチに鍵、中を見る人",
           text: "きかいを {止|と}めました。ほかの {人|ひと}が うごかさない ように して、かんぜんに {止|と}まったのを {見|み}てから、{手|て}を {入|い}れます。",
           textId: "Mesin sudah dihentikan. Setelah memastikan orang lain tidak bisa menyalakannya dan mesin benar-benar berhenti, baru memasukkan tangan.",
           answer: "ok", tag: null,
@@ -46,7 +47,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: ""
         },
         {
-          id: "safe-s04", icon: "📦🧤",
+          id: "safe-s04", image: "safe_s04.jpg", imageAlt: "手ぶくろをして、カッターで段ボールを切る人",
           text: "カッターで、だんボールを {切|き}る {仕事|しごと}です。きめられた {手|て}ぶくろを します。",
           textId: "Memotong kardus dengan cutter. Memakai sarung tangan yang ditentukan.",
           answer: "ok", tag: null,
@@ -58,7 +59,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "切創用・耐熱用・耐薬品用などの種類がある。食品用の薄い手袋は刃物から守るとは限らない。"
         },
         {
-          id: "safe-s03", icon: "🔩🧤",
+          id: "safe-s03", image: "safe_s03.jpg", imageAlt: "回るドリルの前で、手ぶくろをはめる人",
           text: "ドリルの {仕事|しごと}です。{上司|じょうし}に「{手|て}ぶくろは しないで」と {言|い}われました。{手|て}が よごれるので、{手|て}ぶくろを します。",
           textId: "Pekerjaan memakai bor. Atasan berkata, \"Jangan pakai sarung tangan.\" Karena tangan jadi kotor, tetap memakai sarung tangan.",
           answer: "dame", tag: "danger",
@@ -70,7 +71,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "ボール盤など回転する刃物に手が巻き込まれるおそれがある作業では、手袋の使用が禁止される（安衛則111条）。「機械作業では必ず手袋」と教えない。"
         },
         {
-          id: "safe-s06", icon: "🪚👀",
+          id: "safe-s06", image: "safe_s06.jpg", imageAlt: "動いているきかいに手を入れる先ぱいと男の人",
           text: "{日本人|にほんじん}の {先|せん}ぱいは、うごいて いる きかいに {手|て}を {入|い}れて います。「みんな やって いる」ので、あなたも {同|おな}じ ように します。",
           textId: "Senior orang Jepang memasukkan tangan ke mesin yang bergerak. Karena \"semua orang juga begitu\", Anda melakukan hal yang sama.",
           answer: "dame", tag: "danger",
@@ -83,7 +84,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "シラバス６の事例。機械の種類が不明なので「巻き込まれ」と断定して説明しない。シラバス５「ルールを守らない日本人の真似をしない」。"
         },
         {
-          id: "safe-s05", icon: "🧹⚙️",
+          id: "safe-s05", image: "safe_s05.jpg", imageAlt: "止まったきかいの中を、ブラシでそうじする2人",
           text: "{日本人|にほんじん}の {先|せん}ぱいは、きかいを {止|と}めてから {中|なか}を そうじして います。あなたも {同|おな}じ ように します。",
           textId: "Senior orang Jepang membersihkan bagian dalam mesin setelah menghentikannya. Anda melakukan hal yang sama.",
           answer: "ok", tag: null,
@@ -94,7 +95,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: ""
         },
         {
-          id: "safe-s07", icon: "🦺🪝",
+          id: "safe-s07", image: "safe_s07.jpg", imageAlt: "足場でハーネスのフックをかける人",
           text: "{高|たか}い ところの {仕事|しごと}です。ハーネスを つけて、フックを かけてから {上|あ}がります。",
           textId: "Bekerja di tempat tinggi. Memakai harness dan mengaitkan pengaitnya sebelum naik.",
           answer: "ok", tag: null,
@@ -105,7 +106,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "高さ2m以上で墜落のおそれがある作業は、作業床・手すりが基本。困難なら墜落制止用器具。安全な取付設備に正しく接続する。「2m未満なら安全」ではない。"
         },
         {
-          id: "safe-s08", icon: "🏠⬇️",
+          id: "safe-s08", image: "safe_s08.jpg", imageAlt: "屋根のうすい板の上を歩く人",
           text: "やねの {上|うえ}の {仕事|しごと}です。うすい {板|いた}の {上|うえ}を あるくと ちかいので、その {上|うえ}を あるきます。",
           textId: "Bekerja di atas atap. Karena lebih dekat, berjalan di atas papan tipis.",
           answer: "dame", tag: "danger",
@@ -118,7 +119,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "踏み抜きのおそれがある屋根では、幅30cm以上の歩み板・防網などが必要（安衛則524条）。シラバス６の事例（ハーネス無着用でもあった）。"
         },
         {
-          id: "safe-s09", icon: "🚜❌",
+          id: "safe-s09", image: "safe_s09.jpg", imageAlt: "フォークリフトに乗りこむ人",
           text: "フォークリフトの こうしゅうを うけて いません。{上司|じょうし}が いないので、{少|すこ}しだけ うごかします。",
           textId: "Belum mengikuti pelatihan forklift. Karena atasan tidak ada, menjalankannya sedikit saja.",
           answer: "dame", tag: ["law", "danger"],
@@ -131,7 +132,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "フォークリフトは最大荷重1t以上で技能講習、1t未満で特別教育。車両系建設機械は機体重量3t以上で技能講習、3t未満で特別教育。就業制限業務は会社が無資格者を就かせることも、本人が行うことも禁止。「すぐ逮捕」とは言わない。シラバス５の事例。"
         },
         {
-          id: "safe-s10", icon: "🚜👀",
+          id: "safe-s10", image: "safe_s10.jpg", imageAlt: "フォークリフトの運転手と、歩道を歩く人",
           text: "フォークリフトが {来|き}ます。うんてんして いる {人|ひと}と {目|め}を {合|あ}わせて、{人|ひと}の あるく {道|みち}を {通|とお}ります。",
           textId: "Ada forklift datang. Bertatap mata dengan pengemudinya dan berjalan di jalur pejalan kaki.",
           answer: "ok", tag: null,
@@ -143,7 +144,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: ""
         },
         {
-          id: "safe-s12", icon: "🧴❓",
+          id: "safe-s12", image: "safe_s12.jpg", imageAlt: "せんざいを上司に見せて聞く人",
           text: "{字|じ}が {読|よ}めない せんざいが あります。つかう {前|まえ}に、{上司|じょうし}に {何|なに}か {聞|き}きます。",
           textId: "Ada deterjen yang tulisannya tidak bisa dibaca. Sebelum memakainya, bertanya kepada atasan.",
           answer: "ok", tag: null,
@@ -154,7 +155,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: ""
         },
         {
-          id: "safe-s11", icon: "🧴🧴",
+          id: "safe-s11", image: "safe_s11.jpg", imageAlt: "2つのせんざいをバケツに入れる人",
           text: "トイレの そうじです。よごれが とれないので、2つの せんざいを まぜて つかいます。",
           textId: "Membersihkan toilet. Karena kotorannya tidak hilang, mencampur 2 jenis deterjen.",
           answer: "dame", tag: "danger",
@@ -166,7 +167,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "塩素系と酸性の洗浄剤で塩素ガスが出る。続けて使って流しや床で混ざる場合も危険。寮の掃除でも起きる。"
         },
         {
-          id: "safe-s13", icon: "⛑️🔓",
+          id: "safe-s13", image: "safe_s13.jpg", imageAlt: "ヘルメットのあごひもがさがっている人",
           text: "{仕事|しごと}の {前|まえ}に、ヘルメットを かぶります。あつい ので、あごの ひもは しめません。",
           textId: "Sebelum bekerja, memakai helm. Karena panas, tali dagunya tidak dikencangkan.",
           answer: "dame", tag: ["rule", "danger"],
@@ -178,7 +179,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: ""
         },
         {
-          id: "safe-s14", icon: "😰🗣️",
+          id: "safe-s14", image: "safe_s14.jpg", imageAlt: "手を見せながら上司に話す人",
           text: "きかいに {手|て}が はさまれ そうに なりました。けがは ありません。でも、{上司|じょうし}に {言|い}います。",
           textId: "Tangan hampir terjepit mesin. Tidak terluka, tetapi tetap memberi tahu atasan.",
           answer: "ok", tag: null,
@@ -190,7 +191,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "ヒヤリハット。報告した人を責めない職場づくりが大事。"
         },
         {
-          id: "safe-s15", icon: "🩹🤐",
+          id: "safe-s15", image: "safe_s15.jpg", imageAlt: "指を背中にかくす人と、奥の上司",
           text: "カッターで {指|ゆび}を {少|すこ}し {切|き}りました。{小|ちい}さい きずなので、だれにも {言|い}いません。",
           textId: "Jari sedikit teriris cutter. Karena lukanya kecil, tidak memberi tahu siapa pun.",
           answer: "dame", tag: "rule",
@@ -202,7 +203,7 @@ window.IJFA_THEMES.safety = {
           teacherNote: "仕事のけがは労災保険の対象（外国人も同じ）。「4日休まないと治療に使えない」は誤り。労災かくしは会社の法令違反。"
         },
         {
-          id: "safe-s16", icon: "❓🙋",
+          id: "safe-s16", image: "safe_s16.jpg", imageAlt: "手を上げて上司に聞く人",
           text: "はじめての {仕事|しごと}です。やり{方|かた}が よく わかりません。まわりの {人|ひと}を まねしないで、{上司|じょうし}に {聞|き}いてから やります。",
           textId: "Pekerjaan pertama kali dan kurang paham caranya. Tidak meniru orang di sekitar, tetapi bertanya kepada atasan dulu baru mengerjakan.",
           answer: "ok", tag: null,

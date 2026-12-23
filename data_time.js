@@ -2,6 +2,7 @@
 // テーマ「時間と 休みの れんらく」の問題データ
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は time_j01.jpg〜time_j11.jpg（ChatGPTで作成、900×600）
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // =====================================================================
 window.IJFA_THEMES = window.IJFA_THEMES || {};
@@ -20,7 +21,7 @@ window.IJFA_THEMES.time = {
       description: "{時間|じかん}を まもる・れんらくの しかた",
       questions: [
         {
-          id: "time-j01", icon: "🕗✅",
+          id: "time-j01", image: "time_j01.jpg", imageAlt: "作業着で、工場の入り口に立つ人。時計は7時55分",
           text: "{仕事|しごと}は 8{時|じ}からです。7{時|じ}55{分|ふん}に {仕事|しごと}の {場所|ばしょ}に います。じゅんびも {終|お}わって います。",
           textId: "Kerja mulai pukul 8. Pukul 7.55 sudah berada di tempat kerja dan sudah siap.",
           answer: "ok", tag: null,
@@ -32,7 +33,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j02", icon: "🕗🏃",
+          id: "time-j02", image: "time_j02.jpg", imageAlt: "会社の門に走って入る人。時計は8時",
           text: "{仕事|しごと}は 8{時|じ}からです。8{時|じ} ちょうどに {会社|かいしゃ}に つきます。",
           textId: "Kerja mulai pukul 8. Tiba di perusahaan tepat pukul 8.",
           answer: "dame", tag: "rule",
@@ -45,7 +46,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j03", icon: "🌙🎮",
+          id: "time-j03", image: "time_j03.jpg", imageAlt: "夜2時、ベッドの上でゲームをする人",
           text: "あしたは {仕事|しごと}です。{夜|よる} 2{時|じ}まで ゲームを します。",
           textId: "Besok kerja. Bermain game sampai pukul 2 malam.",
           answer: "dame", tag: "danger",
@@ -58,7 +59,7 @@ window.IJFA_THEMES.time = {
           teacherNote: "駐在記録では、遅刻・寝坊・夜更かしが8件。"
         },
         {
-          id: "time-j04", icon: "⏰⏰",
+          id: "time-j04", image: "time_j04.jpg", imageAlt: "ねる前に、スマホと目ざまし時計をセットする人",
           text: "ねる {前|まえ}に、アラームを 2つ セットします。",
           textId: "Sebelum tidur, memasang 2 alarm.",
           answer: "ok", tag: null,
@@ -69,7 +70,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j05", icon: "😴🤐",
+          id: "time-j05", image: "time_j05.jpg", imageAlt: "ねぐせのまま、道を急いで走る人",
           text: "ねぼうしました。5{分|ふん} おくれます。5{分|ふん}だけなので、れんらくしません。",
           textId: "Kesiangan dan akan terlambat 5 menit. Karena hanya 5 menit, tidak memberi kabar.",
           answer: "dame", tag: "rule",
@@ -81,7 +82,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j06", icon: "💬📵",
+          id: "time-j06", image: "time_j06.jpg", imageAlt: "駅のホームで、スマホのメッセージを打つ人",
           text: "ちこくします。{会社|かいしゃ}の ルールは「{電話|でんわ}で れんらく」です。でも、メッセージだけ {送|おく}ります。",
           textId: "Akan terlambat. Aturan perusahaan adalah \"hubungi lewat telepon\", tetapi hanya mengirim pesan.",
           answer: "dame", tag: "rule",
@@ -93,7 +94,7 @@ window.IJFA_THEMES.time = {
           teacherNote: "チャットでの連絡を認めている会社もある。入社したら連絡方法と連絡先を確認する。"
         },
         {
-          id: "time-j07", icon: "🤒🗣️",
+          id: "time-j07", image: "time_j07.jpg", imageAlt: "熱でベッドにいて、作業着の友だちに手を合わせる人",
           text: "{熱|ねつ}が あります。{同|おな}じ {会社|かいしゃ}の {友|とも}だちに「{休|やす}むと {言|い}って おいて」と たのみます。",
           textId: "Demam. Meminta teman sekantor, \"Tolong bilang saya tidak masuk.\"",
           answer: "dame", tag: "rule",
@@ -106,7 +107,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j08", icon: "🤒📞",
+          id: "time-j08", image: "time_j08.jpg", imageAlt: "熱がある人が電話をしている。時計は7時半",
           text: "{熱|ねつ}が あります。{仕事|しごと}が はじまる {前|まえ}に、{自分|じぶん}で {会社|かいしゃ}に {電話|でんわ}します。",
           textId: "Demam. Sebelum jam kerja mulai, menelepon sendiri ke perusahaan.",
           answer: "ok", tag: null,
@@ -117,7 +118,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j09", icon: "🕘📞",
+          id: "time-j09", image: "time_j09.jpg", imageAlt: "熱がある人が電話をしている。時計は9時",
           text: "{今日|きょう}は {休|やす}みます。{仕事|しごと}が はじまって 1{時間後|じかんご}に、{会社|かいしゃ}に {電話|でんわ}します。",
           textId: "Hari ini tidak masuk. Menelepon perusahaan 1 jam setelah jam kerja mulai.",
           answer: "dame", tag: "rule",
@@ -130,7 +131,7 @@ window.IJFA_THEMES.time = {
           teacherNote: "駐在記録では、連絡なしの欠勤が6件。"
         },
         {
-          id: "time-j10", icon: "📅🙋",
+          id: "time-j10", image: "time_j10.jpg", imageAlt: "カレンダーを見ながら、上司と話す人",
           text: "{来月|らいげつ}、{休|やす}みを とりたいです。{早|はや}めに {会社|かいしゃ}の {人|ひと}に そうだんします。",
           textId: "Bulan depan ingin cuti. Berkonsultasi lebih awal dengan perusahaan.",
           answer: "ok", tag: null,
@@ -141,7 +142,7 @@ window.IJFA_THEMES.time = {
           teacherNote: ""
         },
         {
-          id: "time-j11", icon: "🌙🏠❓",
+          id: "time-j11", image: "time_j11.jpg", imageAlt: "夜、大きなバッグを持って、友だちの家に来た人",
           text: "{寮|りょう}の ルールは「{外|そと}で とまる ときは、{先|さき}に {言|い}う」です。{言|い}わないで、{友|とも}だちの {家|いえ}に とまります。",
           textId: "Aturan asrama: \"Jika menginap di luar, beri tahu dulu.\" Menginap di rumah teman tanpa memberi tahu.",
           answer: "dame", tag: "rule",

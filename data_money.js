@@ -2,6 +2,7 @@
 // テーマ「お金」の問題データ（第1弾：3セット・21問）
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は money_k01.jpg〜money_k12.jpg（ChatGPTで作成、900×600）
 // ・tag は "law"（ほうりつ いはん）"rule"（ルールいはん）"danger"（あぶない）
 //   合法なギャンブルは "law" にしない（学校としてすすめない → "danger"）
 // ・罰則の数字は生徒の画面に出さない。teacherNote（先生用メモ）だけに書く
@@ -41,7 +42,7 @@ window.IJFA_THEMES.money = {
       },
       questions: [
         {
-          id: "money-k01", icon: "📱🎰",
+          id: "money-k01", image: "money_k01.jpg", imageAlt: "スマホのカジノのサイトと、カードを持つ人",
           text: "{日本|にほん}から、インドネシア{語|ご}の オンラインカジノの サイトで、お{金|かね}を かけます。",
           textId: "Dari Jepang, bertaruh uang di situs kasino online berbahasa Indonesia.",
           answer: "dame", tag: "law", heavy: true,
@@ -56,7 +57,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "刑法185条（賭博罪）50万円以下の罰金または科料。常習は186条で3年以下の拘禁刑。技能実習・特定技能では、賭博の拘禁刑の判決が退去強制事由に当たり得る。インドネシアでも新刑法（2026年1月2日施行）で禁止。「ほんとうに あった 話」は2024年静岡県掛川市の強盗致傷事件（インドネシア人技能実習生。公判で検察が「オンラインギャンブルで給料を使い果たした」と指摘。2025年10月に懲役6年の判決と報道）。判決は強盗致傷によるもので、オンラインカジノの罪ではない。お金の問題が別の事件につながるリスクの例として使う（2026-11-11 坂井さん了承）。"
         },
         {
-          id: "money-k02", icon: "⚽💸",
+          id: "money-k02", image: "money_k02.jpg", imageAlt: "スマホで、サッカーにお金をかけるサイトを見る人",
           text: "サッカーの しあいに お{金|かね}を かける {外国|がいこく}の サイトを、{日本|にほん}から つかいます。",
           textId: "Dari Jepang, memakai situs asing untuk bertaruh uang pada pertandingan sepak bola.",
           answer: "dame", tag: "law",
@@ -68,7 +69,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "日本の公営競技・スポーツくじとは別。"
         },
         {
-          id: "money-k03", icon: "🏦🎁",
+          id: "money-k03", image: "money_k03.jpg", imageAlt: "友だちに、つうちょうとカードをわたす人",
           text: "{国|くに}に {帰|かえ}る {前|まえ}に、{自分|じぶん}の ぎんこうの こうざと カードを、{友|とも}だちに あげます。お{金|かね}は もらいません。",
           textId: "Sebelum pulang, memberikan rekening bank dan kartu ATM kepada teman. Tidak menerima uang.",
           answer: "dame", tag: "law", heavy: true,
@@ -81,7 +82,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "犯罪収益移転防止法26条2項（2026年7月10日施行）。3年以下の拘禁刑・500万円以下の罰金（両方のことも）。業として行うと5年以下・1,000万円以下（26条3項）。改正前の「1年以下・100万円以下」は使わない。「送金犯罪」（32条）とは別の罪。警察庁は帰国時の口座譲渡について外国人向けに注意喚起している。"
         },
         {
-          id: "money-k04", icon: "💳💰",
+          id: "money-k04", image: "money_k04.jpg", imageAlt: "道で、カードとお金をこうかんする2人",
           text: "「キャッシュカードを 1まい 3{万円|まんえん}で {買|か}います」と {言|い}われて、{売|う}ります。",
           textId: "Ada yang berkata, \"Saya beli kartu ATM Anda 30.000 yen,\" lalu Anda menjualnya.",
           answer: "dame", tag: "law", heavy: true,
@@ -94,7 +95,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "「3万円」は教材用の例。日本での口座の買い取り額の相場を示す公的資料はない。警察の注意喚起には「使っていない銀行口座を高価買い取りします」「口座を貸すだけで毎月数万円」という例がある。インドネシアでもPPATKが口座売買（jual beli rekening）を問題にしている。"
         },
         {
-          id: "money-k05", icon: "🏦✅",
+          id: "money-k05", image: "money_k05.jpg", imageAlt: "ぎんこうのまど口で、つうちょうを見せる人",
           text: "{帰|かえ}る {前|まえ}に ぎんこうへ {行|い}って、さいごの きゅうりょうを たしかめてから、こうざを やめます。",
           textId: "Sebelum pulang, pergi ke bank, memastikan gaji terakhir sudah masuk, lalu menutup rekening.",
           answer: "ok", tag: null,
@@ -105,7 +106,7 @@ window.IJFA_THEMES.money = {
           teacherNote: ""
         },
         {
-          id: "money-k06", icon: "🏦➡️🏦",
+          id: "money-k06", image: "money_k06.jpg", imageAlt: "スマホで、べつのこうざにお金をおくる人",
           text: "「あなたの こうざに {来|き}た お{金|かね}を、べつの こうざに おくるだけ。1{回|かい} 1{万円|まんえん}」という しごとを します。",
           textId: "Mengambil pekerjaan: \"Cukup kirim uang yang masuk ke rekening Anda ke rekening lain. Sekali 10.000 yen.\"",
           answer: "dame", tag: "law", heavy: true,
@@ -118,7 +119,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "2026年7月10日施行の「送金犯罪」（犯収法32条）。正当な理由のない有償の送金代行が対象。2年以下の拘禁刑・300万円以下の罰金（反復継続は3年・500万円）。警察は「送金バイト」という言い方を避け、「送金犯罪」と呼んでいる。教材でも「バイト」と書かない。"
         },
         {
-          id: "money-k07", icon: "📦🔁",
+          id: "money-k07", image: "money_k07.jpg", imageAlt: "とどいた箱に、新しい住所の紙をはる人",
           text: "SNSで {見|み}た「にもつを うけとって、べつの {住所|じゅうしょ}に おくるだけ」の しごとを します。",
           textId: "Mengambil pekerjaan yang dilihat di SNS: \"Cukup terima paket lalu kirim ke alamat lain.\"",
           answer: "dame", tag: "law",
@@ -131,7 +132,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "静岡県警・愛媛県警が、技能実習生・留学生などが荷物の受け取り・転送で犯罪に巻き込まれる例について注意喚起している。荷物を受け取ること自体がすべて犯罪ではない。認識・関与で判断される。"
         },
         {
-          id: "money-k08", icon: "📱✍️",
+          id: "money-k08", image: "money_k08.jpg", imageAlt: "スマホの店で、友だちの前でけいやく書に書く人",
           text: "{友|とも}だちに「あなたの {名前|なまえ}で スマホを けいやくして。お{金|かね}は わたしが はらう。1{万円|まんえん} あげる」と {言|い}われて、けいやくします。",
           textId: "Teman berkata, \"Kontrak HP atas namamu. Aku yang bayar. Kuberi 10.000 yen,\" lalu Anda membuat kontrak.",
           answer: "dame", tag: "law",
@@ -144,7 +145,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "警視庁「携帯電話等を販売店からだまし取る行為は犯罪です」（2026年9月更新）。いわゆる「契約バイト」。「即日現金を渡します」「請求書は無視」などの勧誘文句がある。詐欺罪は10年以下の拘禁刑。"
         },
         {
-          id: "money-k09", icon: "📶🤝",
+          id: "money-k09", image: "money_k09.jpg", imageAlt: "友だちに、SIMカードを売る人",
           text: "{国|くに}に {帰|かえ}るので、つかって いる SIMカードを {友|とも}だちに {売|う}ります。",
           textId: "Karena akan pulang, menjual kartu SIM yang sedang dipakai kepada teman.",
           answer: "dame", tag: ["rule", "danger"],
@@ -157,7 +158,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "携帯電話不正利用防止法。契約中の回線の譲渡は携帯会社の承諾が必要。承諾なく有償譲渡を業として行うと2年以下の拘禁刑・300万円以下の罰金。1回の譲渡がすべて同じ刑罰になるわけではないので、「ほうりつ いはん」ではなく「ルールいはん」「あぶない」にした。スマホ本体（SIMなし）の中古売買とは別。分割払いは帰国しても消えない。"
         },
         {
-          id: "money-k10", icon: "🏪🙅",
+          id: "money-k10", image: "money_k10.jpg", imageAlt: "コンビニのレジで働く人",
           text: "{休|やす}みの {日|ひ}に、コンビニで アルバイトを します。",
           textId: "Pada hari libur, kerja paruh waktu di minimarket.",
           answer: "dame", tag: "law",
@@ -171,7 +172,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "技能実習生はアルバイトができない（OTIT「外国人技能実習適正実施マニュアル」）。特定技能も、入管庁の特定技能総合支援サイトのFAQで「アルバイトはできません」と案内されている。無許可の資格外活動は入管法73条（1年以下の拘禁刑・200万円以下の罰金）。災害などの特別な場合の扱いはあるが、普通の副業ができるという意味ではない。生徒から「留学生はコンビニで働いている」と出たら：留学生は「資格外活動許可」を取って決められた時間だけ働いている。技能実習・特定技能は決められた会社・仕事で働くための在留資格なので、同じようにはできない。くみあい・TSKは、副業を許可する機関ではない。"
         },
         {
-          id: "money-k11", icon: "🛵🍔",
+          id: "money-k11", image: "money_k11.jpg", imageAlt: "大きなバッグをせおって、自転車ではいたつする人",
           text: "{休|やす}みの {日|ひ}に、フードデリバリーの アプリで はいたつを します。",
           textId: "Pada hari libur, mengantar makanan lewat aplikasi pesan-antar.",
           answer: "dame", tag: "law",
@@ -183,7 +184,7 @@ window.IJFA_THEMES.money = {
           teacherNote: "雇用契約でなくても、収入を伴う活動は資格外活動になり得る。SNSでの有料の仕事（広告・制作など）も同じ。"
         },
         {
-          id: "money-k12", icon: "🏦🇮🇩",
+          id: "money-k12", image: "money_k12.jpg", imageAlt: "そうきんの会社のまど口で、お金とカードを出す人",
           text: "{家族|かぞく}に お{金|かね}を おくる とき、ぎんこうや とうろくされた そうきんの {会社|かいしゃ}を つかいます。",
           textId: "Saat mengirim uang ke keluarga, memakai bank atau perusahaan pengiriman uang yang terdaftar.",
           answer: "ok", tag: null,

@@ -7,6 +7,7 @@
 //   ③ ◎○✖ ………………… 問題に choices を書く。grade は "best"（◎）"ok"（○）"ng"（✖）
 // ・intro はセットの最初に出す「きじゅん」の画面、summary は結果の画面に出す「まとめ」
 // ・tag は "rule"（ルールいはん）"meiwaku"（めいわく）"danger"（あぶない）。2つ書くときは ["rule","meiwaku"]
+// ・セット1の絵は dorm_k01.jpg〜dorm_k11.jpg（ChatGPTで作成、900×600）
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // =====================================================================
 window.IJFA_THEMES = window.IJFA_THEMES || {};
@@ -25,7 +26,7 @@ window.IJFA_THEMES.dorm = {
       description: "タバコ・{音|おと}・{火|ひ}・そうじ",
       questions: [
         {
-          id: "dorm-k01", icon: "🚬🛏️",
+          id: "dorm-k01", image: "dorm_k01.jpg", imageAlt: "へやのベッドにすわって、タバコをすう人",
           text: "へやの {中|なか}で タバコを すいます。",
           textId: "Merokok di dalam kamar.",
           answer: "dame", tag: "rule",
@@ -39,7 +40,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "駐在記録では室内喫煙が9件。繰り返して途中帰国になった例が複数ある。"
         },
         {
-          id: "dorm-k02", icon: "🚬🌇",
+          id: "dorm-k02", image: "dorm_k02.jpg", imageAlt: "ベランダでタバコをすう人。となりに洗たく物",
           text: "ベランダで タバコを すいます。",
           textId: "Merokok di balkon.",
           answer: "dame", tag: ["rule", "meiwaku"],
@@ -52,7 +53,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "法律ではなく寮則・管理規約による禁止。多くの寮・アパートで禁止されている。"
         },
         {
-          id: "dorm-k03", icon: "🚬✅",
+          id: "dorm-k03", image: "dorm_k03.jpg", imageAlt: "外のきつえんじょで、タバコをすう人",
           text: "きめられた {場所|ばしょ}（きつえんじょ）で タバコを すいます。",
           textId: "Merokok di tempat merokok yang ditentukan.",
           answer: "ok", tag: null,
@@ -63,7 +64,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: ""
         },
         {
-          id: "dorm-k04", icon: "🌙📱🔊",
+          id: "dorm-k04", image: "dorm_k04.jpg", imageAlt: "夜11時、へやでスピーカーで電話をする人",
           text: "{夜|よる} 11{時|じ}、へやで スピーカーで {電話|でんわ}を します。",
           textId: "Pukul 11 malam, menelepon dengan pengeras suara (speaker) di kamar.",
           answer: "dame", tag: "meiwaku",
@@ -76,7 +77,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: ""
         },
         {
-          id: "dorm-k05", icon: "🌙🎧",
+          id: "dorm-k05", image: "dorm_k05.jpg", imageAlt: "夜、イヤホンをして、小さい声で電話をする人",
           text: "{夜|よる}、イヤホンを して、{小|ちい}さい {声|こえ}で みじかく {電話|でんわ}します。",
           textId: "Malam hari, menelepon sebentar dengan earphone dan suara pelan.",
           answer: "ok", tag: null,
@@ -87,7 +88,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: ""
         },
         {
-          id: "dorm-k06", icon: "🌙👥😂",
+          id: "dorm-k06", image: "dorm_k06.jpg", imageAlt: "夜9時すぎ、へやで大きな声で笑う6人",
           text: "{夜|よる} 9{時|じ}すぎ、へやに {友|とも}だちが 5{人|にん} {来|き}て、{話|はな}して わらいます。",
           textId: "Lewat pukul 9 malam, 5 teman datang ke kamar, mengobrol dan tertawa.",
           answer: "dame", tag: "meiwaku",
@@ -100,7 +101,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "駐在記録では騒音・苦情が8件。"
         },
         {
-          id: "dorm-k07", icon: "🍳🔥🚶",
+          id: "dorm-k07", image: "dorm_k07.jpg", imageAlt: "火のついたフライパンと、ろうかを歩いていく人",
           text: "{料理|りょうり}の とちゅうで、{火|ひ}を つけたまま へやに もどります。",
           textId: "Saat memasak, kembali ke kamar dengan api masih menyala.",
           answer: "dame", tag: "danger",
@@ -112,7 +113,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "駐在記録に小火の例がある。"
         },
         {
-          id: "dorm-k08", icon: "🛢️🚰",
+          id: "dorm-k08", image: "dorm_k08.jpg", imageAlt: "フライパンの油を、台所の流しに流す人",
           text: "のこった {油|あぶら}を、{台所|だいどころ}の {流|なが}しに ながします。",
           textId: "Membuang sisa minyak goreng ke bak cuci dapur.",
           answer: "dame", tag: "rule",
@@ -125,7 +126,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "油の捨て方は自治体で違う場合がある。駐在記録に漏水の例がある。"
         },
         {
-          id: "dorm-k09", icon: "🧳🛏️",
+          id: "dorm-k09", image: "dorm_k09.jpg", imageAlt: "夜、へやにふとんをしく人と、バッグを持った友だち",
           text: "{寮|りょう}に すんで いない {友|とも}だちを、へやに とめます。",
           textId: "Mengajak teman yang bukan penghuni asrama untuk menginap di kamar.",
           answer: "dame", tag: "rule",
@@ -137,7 +138,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "会社・寮によってルールが違う。駐在記録には無断外泊の例もある。"
         },
         {
-          id: "dorm-k10", icon: "🧽✨",
+          id: "dorm-k10", image: "dorm_k10.jpg", imageAlt: "スポンジで、コンロと流しをふく人",
           text: "{台所|だいどころ}や トイレを つかった あと、すぐ きれいに します。",
           textId: "Setelah memakai dapur atau toilet, langsung membersihkannya.",
           answer: "ok", tag: null,
@@ -149,7 +150,7 @@ window.IJFA_THEMES.dorm = {
           teacherNote: "駐在記録では寮の汚れの指摘が5件。"
         },
         {
-          id: "dorm-k11", icon: "🗑️📅",
+          id: "dorm-k11", image: "dorm_k11.jpg", imageAlt: "ゴミぶくろを、ネットのある場所に出す人",
           text: "ゴミを、きまった {日|ひ}の、きまった {時間|じかん}に、きまった {場所|ばしょ}に {出|だ}します。",
           textId: "Membuang sampah pada hari, jam, dan tempat yang ditentukan.",
           answer: "ok", tag: null,

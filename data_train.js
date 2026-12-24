@@ -2,6 +2,7 @@
 // テーマ「電車・お店のルール」の問題データ
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は trn_b01.jpg〜trn_b06.jpg、trn_s07.jpg〜trn_s14.jpg（ChatGPTで作成、900×600）
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // ・元の案：claude/quiz_draft_train_garbage_v1.md、調査 claude/research_train_shop_2026-12.md
 // =====================================================================
@@ -21,7 +22,7 @@ window.IJFA_THEMES.train = {
       description: "OKですか、ダメですか。よく {読|よ}んで、{考|かんが}えます。",
       questions: [
         {
-          id: "trn-b01", icon: "🚃💴",
+          id: "trn-b01", image: "trn_b01.jpg", imageAlt: "駅のせいさんきに、お金を入れる人",
           text: "{電車|でんしゃ}で のりこしました。{改札|かいさつ}を {出|で}る {前|まえ}に、せいさんきで たりない お{金|かね}を はらいます。",
           textId: "Naik kereta melewati stasiun tujuan tiket. Sebelum keluar gerbang tiket, membayar kekurangan di mesin penyesuaian tarif.",
           answer: "ok", tag: null,
@@ -32,7 +33,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-b02", icon: "🚃🤫",
+          id: "trn-b02", image: "trn_b02.jpg", imageAlt: "駅で、友だちに小さい声で話しかけられながら、きっぷを持つ人",
           text: "{友|とも}だちに やり{方|かた}を {教|おし}えて もらって、{安|やす}い きっぷで {遠|とお}くまで {乗|の}ります。",
           textId: "Diajari teman caranya, lalu naik kereta jauh dengan tiket murah.",
           answer: "dame", tag: ["law", "danger"],
@@ -45,7 +46,7 @@ window.IJFA_THEMES.train = {
           teacherNote: "シラバス７の事例（キセル・無賃乗車を繰り返し、警察沙汰の後に途中帰国）。鉄道会社の規則で増運賃（JR東日本は普通運賃＋2倍）、鉄道営業法29条でも処罰対象。具体的な方法は教えない。"
         },
         {
-          id: "trn-b04", icon: "🚧🏃",
+          id: "trn-b04", image: "trn_b04.jpg", imageAlt: "駅の改札で、前の人のすぐうしろを歩く人",
           text: "{改札|かいさつ}が しまりました。{前|まえ}の {人|ひと}の うしろに ついて、いっしょに {通|とお}ります。",
           textId: "Gerbang tiket tertutup. Ikut lewat di belakang orang di depan.",
           answer: "dame", tag: "rule",
@@ -57,7 +58,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-b03", icon: "🚧🙋",
+          id: "trn-b03", image: "trn_b03.jpg", imageAlt: "しまった改札をゆびさして、駅員と話す人",
           text: "{改札|かいさつ}が しまりました。{駅員|えきいん}の いる {所|ところ}へ {行|い}って、{聞|き}きます。",
           textId: "Gerbang tiket tertutup. Pergi ke tempat petugas stasiun dan bertanya.",
           answer: "ok", tag: null,
@@ -68,7 +69,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-b06", icon: "💳⬆️",
+          id: "trn-b06", image: "trn_b06.jpg", imageAlt: "カードをおいたせいさんきに、お金を入れる人",
           text: "ICカードの お{金|かね}が たりません。せいさんきで チャージしてから、{改札|かいさつ}を {出|で}ます。",
           textId: "Saldo kartu IC tidak cukup. Mengisi saldo di mesin penyesuaian dulu, baru keluar gerbang.",
           answer: "ok", tag: null,
@@ -79,7 +80,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-b05", icon: "💳🤝",
+          id: "trn-b05", image: "trn_b05.jpg", imageAlt: "改札の前で、カードを友だちにわたす人",
           text: "{自分|じぶん}の {名前|なまえ}が {入|はい}った ICカードを、{友|とも}だちに かして、{電車|でんしゃ}に {乗|の}って もらいます。",
           textId: "Meminjamkan kartu IC yang bertuliskan nama sendiri kepada teman untuk naik kereta.",
           answer: "dame", tag: "rule",
@@ -91,7 +92,7 @@ window.IJFA_THEMES.train = {
           teacherNote: "記名式ICカード・定期券は本人のみ。無記名の大人用カードは持ち主の了解があれば他人も使えるが、途中で受け渡すのはダメ。「ICカードの貸し借りは全部違法」とは教えない。"
         },
         {
-          id: "trn-s08", icon: "🍡😋",
+          id: "trn-s08", image: "trn_s08.jpg", imageAlt: "スーパーで、店員から小さい食べ物をもらう人",
           text: "スーパーの ししょくコーナーで、{店員|てんいん}に「どうぞ」と {言|い}われた {物|もの}を {一|ひと}つ {食|た}べます。",
           textId: "Di sudut cicip supermarket, makan satu yang ditawarkan pegawai dengan \"silakan\".",
           answer: "ok", tag: null,
@@ -102,7 +103,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-s07", icon: "🍞🛒",
+          id: "trn-s07", image: "trn_s07.jpg", imageAlt: "スーパーのパン売り場で、ふくろをあけてパンを食べる人",
           text: "スーパーで、お{金|かね}を はらう {前|まえ}に、パンの {袋|ふくろ}を あけて {食|た}べます。あとで レジで はらう つもりです。",
           textId: "Di supermarket, sebelum membayar, membuka bungkus roti lalu memakannya. Berniat membayar nanti di kasir.",
           answer: "dame", tag: "rule",
@@ -114,7 +115,7 @@ window.IJFA_THEMES.train = {
           teacherNote: "「開けたら必ず窃盗罪」とは教えない。トラブル防止の店のルールとして。"
         },
         {
-          id: "trn-s10", icon: "🧾🙋",
+          id: "trn-s10", image: "trn_s10.jpg", imageAlt: "セルフレジで、商品を持って手をあげる人",
           text: "セルフレジで、{一|ひと}つの {商品|しょうひん}が よみとれません。{店員|てんいん}を よびます。",
           textId: "Di kasir mandiri, satu barang tidak bisa dipindai. Memanggil pegawai.",
           answer: "ok", tag: null,
@@ -125,7 +126,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-s09", icon: "🧾🛍️",
+          id: "trn-s09", image: "trn_s09.jpg", imageAlt: "セルフレジの前で、商品をふくろに入れる人",
           text: "セルフレジで、{一|ひと}つの {商品|しょうひん}が よみとれませんでした。めんどうなので、そのまま {袋|ふくろ}に {入|い}れて {出|で}ます。",
           textId: "Di kasir mandiri, satu barang tidak terpindai. Karena repot, langsung dimasukkan ke kantong lalu keluar.",
           answer: "dame", tag: ["law", "danger"],
@@ -137,7 +138,7 @@ window.IJFA_THEMES.train = {
           teacherNote: "万引きは窃盗罪（10年以下の拘禁刑または50万円以下の罰金）。「見つかったら払えばいい」は誤り。精算漏れを全て故意と断定する教材にはしない。"
         },
         {
-          id: "trn-s11", icon: "🔌📱",
+          id: "trn-s11", image: "trn_s11.jpg", imageAlt: "店のかべのコンセントに、スマホをつなぐ人",
           text: "お{店|みせ}の かべに コンセントが ありました。スマホの でんちが ないので、だまって じゅうでんします。",
           textId: "Ada stopkontak di dinding toko. Karena baterai HP habis, diam-diam mengisi daya.",
           answer: "dame", tag: "law",
@@ -149,7 +150,7 @@ window.IJFA_THEMES.train = {
           teacherNote: "刑法245条（電気は財物とみなす）。シラバス４「レストランで勝手に充電は盗電」。"
         },
         {
-          id: "trn-s12", icon: "🔌✅",
+          id: "trn-s12", image: "trn_s12.jpg", imageAlt: "コンセントの絵があるテーブルで、スマホをじゅうでんする人",
           text: "「じゅうでん できます」と {書|か}いて ある {席|せき}で、スマホを じゅうでんします。",
           textId: "Mengisi daya HP di kursi yang bertuliskan \"bisa mengisi daya\".",
           answer: "ok", tag: null,
@@ -160,7 +161,7 @@ window.IJFA_THEMES.train = {
           teacherNote: ""
         },
         {
-          id: "trn-s14", icon: "🍪📅",
+          id: "trn-s14", image: "trn_s14.jpg", imageAlt: "へやで、おかしのふくろのラベルを見る人",
           text: "あけて いない おかしです。しょうみきげんが きのうでした。{自分|じぶん}で ようすを たしかめて、{食|た}べます。",
           textId: "Camilan yang belum dibuka. Batas \"shoumi kigen\" (paling enak sebelum) adalah kemarin. Memeriksa sendiri keadaannya, lalu memakannya.",
           answer: "ok", tag: null,
@@ -172,7 +173,7 @@ window.IJFA_THEMES.train = {
           teacherNote: "賞味期限・消費期限とも「未開封で表示どおり保存した場合」。"
         },
         {
-          id: "trn-s13", icon: "🍱📅",
+          id: "trn-s13", image: "trn_s13.jpg", imageAlt: "へやで、おべんとうを食べる人",
           text: "コンビニの おべんとうです。しょうひきげんが きのうでした。もったいないので {食|た}べます。",
           textId: "Bento minimarket. Batas \"shouhi kigen\" (batas aman dimakan) adalah kemarin. Karena sayang, tetap dimakan.",
           answer: "dame", tag: "danger",

@@ -2,6 +2,7 @@
 // テーマ「スマホ・SNS」の問題データ（第1弾：3セット・22問）
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は sns_p01.jpg〜sns_p10.jpg、セット2の絵は sns_n01.jpg〜sns_n07.jpg（ChatGPTで作成、900×600）
 // ・tag は "law"（ほうりつ いはん）"rule"（ルールいはん）"danger"（あぶない）"meiwaku"（めいわく）
 // ・罰則の数字は生徒の画面に出さない。teacherNote（先生用メモ）だけに書く
 // ・相談先は「会社・くみあい・IJFA」。特定技能の人は「TSK」（登録支援機関）
@@ -41,7 +42,7 @@ window.IJFA_THEMES.sns = {
       },
       questions: [
         {
-          id: "sns-p01", icon: "📩🏦",
+          id: "sns-p01", image: "sns_p01.jpg", imageAlt: "へやで、ぎんこうの絵が出たスマホの画面をおす人",
           text: "「ぎんこうです。カードが {止|と}まりました。ここから {入力|にゅうりょく}して ください」と SMSが {来|き}ました。リンクを おして、パスワードを {入|い}れます。",
           textId: "Datang SMS: \"Dari bank. Kartu Anda diblokir. Silakan input di sini.\" Anda menekan tautan dan memasukkan kata sandi.",
           answer: "dame", tag: "danger",
@@ -54,7 +55,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "フィッシング。神奈川県警（2026年7月3日更新）：銀行・カード・通信・通販・配送業者などを装い、偽サイトでID・カード情報を盗む。"
         },
         {
-          id: "sns-p02", icon: "📩📦",
+          id: "sns-p02", image: "sns_p02.jpg", imageAlt: "へやで、にもつの絵が出たスマホの画面をおす人",
           text: "「おにもつを おとどけ できませんでした。こちらで かくにん して ください」と SMSが {来|き}ました。{何|なに}も {買|か}って いませんが、リンクを おします。",
           textId: "Datang SMS: \"Paket Anda tidak dapat dikirim. Silakan cek di sini.\" Anda tidak membeli apa-apa, tetapi menekan tautannya.",
           answer: "dame", tag: "danger",
@@ -67,7 +68,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "配送業者を装うSMSは典型的な手口（神奈川県警ほか）。"
         },
         {
-          id: "sns-p03", icon: "🔢🙅",
+          id: "sns-p03", image: "sns_p03.jpg", imageAlt: "電話をしながら、つくえのスマホに出た6けたの番号を言う人",
           text: "{知|し}らない {人|ひと}から {電話|でんわ}が {来|き}ました。「かくにんの ために、SMSに {来|き}た 6けたの {番号|ばんごう}を {教|おし}えて」と {言|い}われて、{教|おし}えます。",
           textId: "Ada telepon dari orang tidak dikenal: \"Untuk konfirmasi, beri tahu 6 digit nomor yang masuk lewat SMS.\" Anda memberitahukannya.",
           answer: "dame", tag: "danger",
@@ -80,7 +81,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "警察庁・基本的なセキュリティ対策。自分で開いた正規のアプリにコードを入力するのはよい。他人に伝えるのがダメ、と区別する。"
         },
         {
-          id: "sns-p04", icon: "📲👀",
+          id: "sns-p04", image: "sns_p04.jpg", imageAlt: "知らない人と話しながら、スマホをそうさする人",
           text: "「てつづきを {手伝|てつだ}います」と {言|い}う {知|し}らない {人|ひと}の {言|い}うとおりに アプリを {入|い}れて、スマホの {画面|がめん}を {見|み}せながら そうさします。",
           textId: "Mengikuti instruksi orang tidak dikenal yang berkata \"Saya bantu prosedurnya\", memasang aplikasi lalu mengoperasikan HP sambil memperlihatkan layarnya.",
           answer: "dame", tag: "danger",
@@ -93,7 +94,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "国民生活センター「副業サポートや投資の名目で借金させる業者に注意！」（2026年5月20日）：遠隔操作・画面共有で本人に借入れや送金をさせる手口。"
         },
         {
-          id: "sns-p05", icon: "🔒📱",
+          id: "sns-p05", image: "sns_p05.jpg", imageAlt: "ロックの画面が出たスマホを、1人で見る人",
           text: "スマホに {画面|がめん}ロックを かけます。ロックの {番号|ばんごう}は、だれにも {言|い}いません。",
           textId: "Memasang kunci layar di HP. Nomor kuncinya tidak diberitahukan kepada siapa pun.",
           answer: "ok", tag: null,
@@ -104,7 +105,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "IPA「日常における情報セキュリティ対策」。"
         },
         {
-          id: "sns-p06", icon: "📱🤝",
+          id: "sns-p06", image: "sns_p06.jpg", imageAlt: "ぎんこうのアプリが入ったスマホを、友だちにわたす人",
           text: "ぎんこうの アプリが {入|はい}った スマホを、{友|とも}だちに {自由|じゆう}に {使|つか}わせます。ロックの {番号|ばんごう}も {教|おし}えます。",
           textId: "Membiarkan teman memakai bebas HP yang berisi aplikasi bank, dan memberi tahu nomor kuncinya.",
           answer: "dame", tag: "danger",
@@ -117,7 +118,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "一時的に電話を貸すことがすべて悪いわけではない。お金や個人情報にアクセスできる状態で自由に使わせる危険を教える。"
         },
         {
-          id: "sns-p07", icon: "📸💴",
+          id: "sns-p07", image: "sns_p07.jpg", imageAlt: "ぎんこうのこうざの画面を、スマホでとる人",
           text: "きゅうりょうが {入|はい}りました。うれしいので、こうざの {画面|がめん}を SNSに のせます。",
           textId: "Gaji masuk. Karena senang, Anda mengunggah tangkapan layar rekening ke media sosial.",
           answer: "dame", tag: "danger",
@@ -130,7 +131,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "投稿自体が違法という意味ではない。お金と個人情報を守るための学校の方針。"
         },
         {
-          id: "sns-p08", icon: "📈🇮🇩",
+          id: "sns-p08", image: "sns_p08.jpg", imageAlt: "投資のグラフが出たスマホと、お金を持つ人",
           text: "SNSで、「{同|おな}じ インドネシア{人|じん}」と {言|い}う {人|ひと}に、「かならず もうかる {投資|とうし}が ある」と さそわれました。お{金|かね}を おくります。",
           textId: "Di media sosial, orang yang mengaku \"sesama orang Indonesia\" mengajak, \"Ada investasi yang pasti untung.\" Anda mengirim uang.",
           answer: "dame", tag: "danger",
@@ -143,7 +144,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "警視庁・外国人向け投資詐欺チラシ：「同じ国籍」と親近感を持たせ、少額の配当を見せて追加送金させる手口。「インドネシア人は特にだまされやすい」とは書かない。"
         },
         {
-          id: "sns-p09", icon: "💕💸",
+          id: "sns-p09", image: "sns_p09.jpg", imageAlt: "夜、ハートと人のかげが出たスマホと、お金を持つ人",
           text: "SNSで {知|し}り{合|あ}った {恋人|こいびと}が います。まだ {会|あ}った ことは ありません。「こまって いるから、お{金|かね}を おくって」と {言|い}われて、おくります。",
           textId: "Anda punya pacar yang dikenal di media sosial dan belum pernah bertemu. Ia berkata, \"Aku sedang kesulitan, kirimi aku uang,\" lalu Anda mengirimnya.",
           answer: "dame", tag: "danger",
@@ -155,7 +156,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "警察庁・SNS型ロマンス詐欺。他人の資金の転送役に使われる場合がある（お金編「おくるだけ」の問題とつながる）。"
         },
         {
-          id: "sns-p10", icon: "🎯💰",
+          id: "sns-p10", image: "sns_p10.jpg", imageAlt: "「いいね」とコインが出たスマホと、お金を持つ人",
           text: "「SNSで『いいね』を おすだけで お{金|かね}が もらえる」しごとを はじめました。{少|すこ}し もらえた あと、「つぎの ミッションは、{先|さき}に お{金|かね}を {入|い}れて」と {言|い}われて、はらいます。",
           textId: "Anda mulai \"pekerjaan\" yang memberi uang hanya dengan menekan \"like\" di media sosial. Setelah menerima sedikit uang, Anda diminta, \"Misi berikutnya, setor uang dulu,\" lalu Anda membayar.",
           answer: "dame", tag: "law",
@@ -196,7 +197,7 @@ window.IJFA_THEMES.sns = {
       },
       questions: [
         {
-          id: "sns-n01", icon: "🏭📸",
+          id: "sns-n01", image: "sns_n01.jpg", imageAlt: "工場で、きかいと働く人をスマホでとる人",
           text: "{工場|こうじょう}の {中|なか}や、{作業|さぎょう}の しゃしんを、{会社|かいしゃ}に {聞|き}かないで SNSに のせます。",
           textId: "Mengunggah foto bagian dalam pabrik atau pekerjaan ke media sosial tanpa bertanya ke perusahaan.",
           answer: "dame", tag: "rule",
@@ -209,7 +210,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "就業規則・秘密保持義務違反として、懲戒・損害賠償の可能性。どんな職場写真もすぐ犯罪というわけではない（営業秘密の不正な漏えいは不正競争防止法の要件を満たす場合に犯罪）。会社ごとの規則を確認する。"
         },
         {
-          id: "sns-n02", icon: "🧑‍🤝‍🧑📸",
+          id: "sns-n02", image: "sns_n02.jpg", imageAlt: "同じ会社の2人がうつったしゃしんを、スマホで見る人",
           text: "{同|おな}じ {会社|かいしゃ}の {人|ひと}の {顔|かお}が うつった しゃしんを、その {人|ひと}に {聞|き}かないで のせます。",
           textId: "Mengunggah foto yang memperlihatkan wajah rekan kerja tanpa bertanya kepada orang itu.",
           answer: "dame", tag: "meiwaku",
@@ -222,7 +223,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "肖像・プライバシーの問題（削除・損害賠償）。同僚の同意があっても、会社の秘密が写っていれば別。"
         },
         {
-          id: "sns-n03", icon: "🪪📸",
+          id: "sns-n03", image: "sns_n03.jpg", imageAlt: "つくえのカードを、スマホでとる人",
           text: "{日本|にほん}に {来|き}た きねんに、{在留|ざいりゅう}カードの しゃしんを SNSに のせます。",
           textId: "Sebagai kenang-kenangan datang ke Jepang, mengunggah foto kartu izin tinggal ke media sosial.",
           answer: "dame", tag: "danger",
@@ -234,7 +235,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "身分証の写真は、提出先と目的を確認する（警察庁・基本的なセキュリティ対策）。闇バイトでは身分証の写真を送らせて脅しに使う手口がある（お金編のD5とつながる）。"
         },
         {
-          id: "sns-n04", icon: "🔍📸",
+          id: "sns-n04", image: "sns_n04.jpg", imageAlt: "しゃしんを大きくして、社員証や建物がうつっていないか見る人",
           text: "しゃしんを のせる {前|まえ}に、うしろに {寮|りょう}の {住所|じゅうしょ}や {社員証|しゃいんしょう}が うつって いないか {見|み}ます。",
           textId: "Sebelum mengunggah foto, memeriksa apakah alamat asrama atau kartu karyawan terlihat di latar belakang.",
           answer: "ok", tag: null,
@@ -245,7 +246,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "IPA：写真の背景、位置情報の共有、アプリの権限。"
         },
         {
-          id: "sns-n05", icon: "💬😡",
+          id: "sns-n05", image: "sns_n05.jpg", imageAlt: "夜、おこられたことを思い出しながら、スマホに書く人",
           text: "{会社|かいしゃ}の {人|ひと}に おこられました。くやしいので、SNSに その {人|ひと}の {名前|なまえ}を {書|か}いて、わるぐちを のせます。",
           textId: "Dimarahi orang di perusahaan. Karena kesal, menulis nama orang itu dan menjelek-jelekkannya di media sosial.",
           answer: "dame", tag: ["law", "meiwaku"],
@@ -258,7 +259,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "侮辱罪（刑法231条：1年以下の拘禁刑・30万円以下の罰金など）、名誉毀損罪（230条：3年以下の拘禁刑または50万円以下の罰金）。真実でも常に適法ではない（公共性などの例外判断がある）。"
         },
         {
-          id: "sns-n06", icon: "🎬📥",
+          id: "sns-n06", image: "sns_n06.jpg", imageAlt: "パソコンで、えいがをダウンロードする人",
           text: "むだんで コピーされた サイトから、えいがや まんがを ダウンロードして ほぞんします。",
           textId: "Mengunduh dan menyimpan film atau manga dari situs yang menyalin tanpa izin (bajakan).",
           answer: "dame", tag: "law",
@@ -271,7 +272,7 @@ window.IJFA_THEMES.sns = {
           teacherNote: "著作権法。有償の音楽・映像を違法と知ってダウンロードすると、要件により2年以下の拘禁刑・200万円以下の罰金など。漫画などは2021年1月から対象が拡大（反復・継続などの要件あり）。「見ただけで必ず犯罪」とは書かない。視聴・保存・アップロードを区別する。"
         },
         {
-          id: "sns-n07", icon: "📺✅",
+          id: "sns-n07", image: "sns_n07.jpg", imageAlt: "へやのテレビで、えいがを見る人",
           text: "えいがや {音楽|おんがく}は、せいきの サービスで {見|み}たり {聞|き}いたり します。",
           textId: "Menonton film dan mendengarkan musik lewat layanan resmi.",
           answer: "ok", tag: null,

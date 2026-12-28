@@ -4,6 +4,7 @@
 // ・分け方は市ごとに違うので、「これは何ゴミ？」は問わない。
 //   「市のルールを たしかめる」「火事・けが・トラブルを ふせぐ」を問う。
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は gbg_g01.jpg〜gbg_g12.jpg（ChatGPTで作成、900×600）
 // ・元の案：claude/quiz_draft_train_garbage_v1.md、調査 claude/research_garbage_2026-12.md
 // =====================================================================
 window.IJFA_THEMES = window.IJFA_THEMES || {};
@@ -22,7 +23,7 @@ window.IJFA_THEMES.garbage = {
       description: "OKですか、ダメですか。よく {読|よ}んで、{考|かんが}えます。",
       questions: [
         {
-          id: "gbg-g01", icon: "🗑️⏰",
+          id: "gbg-g01", image: "gbg_g01.jpg", imageAlt: "ゴミおきばで、ほかのふくろの横にゴミぶくろを置く人",
           text: "ゴミを、きまった {日|ひ}の、きまった {時間|じかん}に、きまった {場所|ばしょ}に {出|だ}します。",
           textId: "Membuang sampah pada hari, jam, dan tempat yang ditentukan.",
           answer: "ok", tag: null,
@@ -33,7 +34,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "新宿区は収集日の朝8時まで、福岡市はごみ出し日の日没〜午前0時など。"
         },
         {
-          id: "gbg-g02", icon: "🗑️🐦",
+          id: "gbg-g02", image: "gbg_g02.jpg", imageAlt: "夕方、ほかのゴミがないゴミおきばに、ゴミぶくろを置く人",
           text: "{朝|あさ} おきられないので、きまった {時間|じかん}より ずっと {前|まえ}の、{前|まえ}の {日|ひ}の {夕方|ゆうがた}に {出|だ}します。",
           textId: "Karena tidak bisa bangun pagi, membuang sampah jauh sebelum jam yang ditentukan, yaitu sore hari sebelumnya.",
           answer: "dame", tag: "meiwaku",
@@ -45,7 +46,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: ""
         },
         {
-          id: "gbg-g04", icon: "🏠📄",
+          id: "gbg-g04", image: "gbg_g04.jpg", imageAlt: "へやで、ゴミの絵がかいてある紙をゆびさして、会社の人と話す人",
           text: "ひっこしました。{市|し}の ゴミの {案内|あんない}を {見|み}て、わからない ところは {会社|かいしゃ}の {人|ひと}に {聞|き}きます。",
           textId: "Pindah rumah. Melihat panduan sampah dari kota, dan bagian yang tidak dimengerti ditanyakan ke orang perusahaan.",
           answer: "ok", tag: null,
@@ -56,7 +57,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "人吉市・大津市・橋本市などにインドネシア語の案内がある。"
         },
         {
-          id: "gbg-g03", icon: "🏠🔁",
+          id: "gbg-g03", image: "gbg_g03.jpg", imageAlt: "かん・紙・びんが入ったふくろを、ゴミおきばに置く人。うしろに段ボール箱",
           text: "ひっこしました。{前|まえ}の {町|まち}と {同|おな}じ {分|わ}け{方|かた}で、ゴミを {出|だ}します。",
           textId: "Pindah rumah. Membuang sampah dengan cara memilah yang sama seperti di kota sebelumnya.",
           answer: "dame", tag: "rule",
@@ -68,7 +69,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "横浜市はキャップ・ラベルが「プラスチック資源」、福岡市は「燃えるごみ」。"
         },
         {
-          id: "gbg-g05", icon: "🔋🔥",
+          id: "gbg-g05", image: "gbg_g05.jpg", imageAlt: "台所で、モバイルバッテリーをゴミぶくろに入れる人",
           text: "{古|ふる}い モバイルバッテリーを、{燃|も}えない ゴミの {袋|ふくろ}に まぜて {出|だ}します。",
           textId: "Membuang power bank lama dengan dicampur ke kantong sampah tidak bisa dibakar.",
           answer: "dame", tag: "danger",
@@ -80,7 +81,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "リチウムイオン電池（モバイルバッテリー、ワイヤレスイヤホン、ハンディファン等）。出し方は自治体で違う。"
         },
         {
-          id: "gbg-g06", icon: "🔋📦",
+          id: "gbg-g06", image: "gbg_g06.jpg", imageAlt: "店で、電池の絵がある箱に、電池を入れる人",
           text: "つかい{終|お}わった でんちは、ほかの ゴミに まぜないで、{市|し}の きめた {方法|ほうほう}で {出|だ}します。",
           textId: "Baterai bekas tidak dicampur dengan sampah lain, dan dibuang sesuai cara yang ditentukan kota.",
           answer: "ok", tag: null,
@@ -91,7 +92,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: ""
         },
         {
-          id: "gbg-g08", icon: "🧴✅",
+          id: "gbg-g08", image: "gbg_g08.jpg", imageAlt: "外で、スプレーかんを、かんのかごに入れる人",
           text: "スプレーの かんは、{中|なか}みを つかい{終|お}わってから、{市|し}の {案内|あんない}の とおりに {出|だ}します。",
           textId: "Kaleng semprot dibuang setelah isinya habis, sesuai panduan kota.",
           answer: "ok", tag: null,
@@ -102,7 +103,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "札幌市は穴をあけない、長野市は屋外で穴をあける。"
         },
         {
-          id: "gbg-g07", icon: "🧴🔥",
+          id: "gbg-g07", image: "gbg_g07.jpg", imageAlt: "台所で、スプレーかんを、紙やバナナのかわが入ったふくろに入れる人",
           text: "スプレーの かんに、{中|なか}みが まだ のこって います。そのまま ほかの ゴミと いっしょに {出|だ}します。",
           textId: "Kaleng semprot masih ada isinya. Dibuang begitu saja bersama sampah lain.",
           answer: "dame", tag: "danger",
@@ -114,7 +115,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: ""
         },
         {
-          id: "gbg-g09", icon: "🏷️🔁",
+          id: "gbg-g09", image: "gbg_g09.jpg", imageAlt: "シールがはられたふくろの横で、ゴミを2つのふくろに分ける人",
           text: "{出|だ}した ゴミに「{分|わ}け{方|かた}が ちがいます」の シールが はられて、のこって いました。{分|わ}けなおして、つぎの ただしい {日|ひ}に {出|だ}します。",
           textId: "Sampah yang dibuang ditempeli stiker \"cara memilah salah\" dan tidak diangkut. Memilah ulang, lalu membuangnya pada hari yang benar berikutnya.",
           answer: "ok", tag: null,
@@ -125,7 +126,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "さいたま市などは警告シールを貼って収集しない。分別の間違いで「その場で罰金」とは教えない。"
         },
         {
-          id: "gbg-g10", icon: "🏷️🌙",
+          id: "gbg-g10", image: "gbg_g10.jpg", imageAlt: "夜、シールとゴミぶくろを持って、ゴミおきばの前を歩く人",
           text: "{出|だ}した ゴミに シールが はられて、のこって いました。{夜|よる}の うちに、シールを はがして、ほかの ゴミおきばに {置|お}きます。",
           textId: "Sampah yang dibuang ditempeli stiker dan tidak diangkut. Malam harinya, stikernya dilepas lalu sampah ditaruh di tempat sampah lain.",
           answer: "dame", tag: "rule",
@@ -137,7 +138,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: ""
         },
         {
-          id: "gbg-g12", icon: "✈️🗣️",
+          id: "gbg-g12", image: "gbg_g12.jpg", imageAlt: "事務所で、れいぞうこ・つくえ・ひこうきのことを、会社の人に話す人",
           text: "{帰国|きこく}の 2か{月|げつ} {前|まえ}に、つかって いる れいぞうこや つくえを どう するか、{会社|かいしゃ}に そうだんします。",
           textId: "Dua bulan sebelum pulang ke Indonesia, berkonsultasi dengan perusahaan tentang kulkas dan meja yang dipakai.",
           answer: "ok", tag: null,
@@ -148,7 +149,7 @@ window.IJFA_THEMES.garbage = {
           teacherNote: "粗大ごみは申込制・有料が多い。エアコン・テレビ・冷蔵庫・洗濯機は家電リサイクル法の対象で、リサイクル料金と収集運搬料金がかかる。"
         },
         {
-          id: "gbg-g11", icon: "✈️🧊",
+          id: "gbg-g11", image: "gbg_g11.jpg", imageAlt: "道に置いたれいぞうこをのこして、旅行バッグを引いて歩く人",
           text: "{帰国|きこく}の {日|ひ}、もう つかわない れいぞうこを、{寮|りょう}の {前|まえ}の {道|みち}に {置|お}いて {帰|かえ}ります。",
           textId: "Pada hari pulang ke Indonesia, meninggalkan kulkas yang tidak dipakai lagi di jalan depan asrama.",
           answer: "dame", tag: ["law", "meiwaku"],

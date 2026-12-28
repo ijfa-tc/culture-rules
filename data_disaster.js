@@ -2,6 +2,7 @@
 // テーマ「さいがい・びょうき」の問題データ
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は dis_d01.jpg〜dis_d14.jpg（ChatGPTで作成、900×600）
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // ・元の案：claude/quiz_draft_disaster_v1.md
 // =====================================================================
@@ -21,7 +22,7 @@ window.IJFA_THEMES.disaster = {
       description: "OKですか、ダメですか。よく {読|よ}んで、{考|かんが}えます。",
       questions: [
         {
-          id: "dis-d01", icon: "🏠🏃",
+          id: "dis-d01", image: "dis_d01.jpg", imageAlt: "ゆれているへやで、ドアへ走る人",
           text: "{寮|りょう}で {地震|じしん}です。ゆれて いる {間|あいだ}に、すぐ {外|そと}へ {走|はし}って {出|で}ます。",
           textId: "Gempa di asrama. Selagi masih bergoyang, langsung lari keluar.",
           answer: "dame", tag: "danger",
@@ -34,7 +35,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: "BMKGは可能なら外へ出る行動も掲載、気象庁は屋内ではあわてて飛び出さないと明示。「インドネシア人は外へ走る」とは一般化しない。シラバス３の注意事項。"
         },
         {
-          id: "dis-d02", icon: "🏠🛡️",
+          id: "dis-d02", image: "dis_d02.jpg", imageAlt: "ゆれているへやで、つくえの下で頭をまもる人",
           text: "ゆれて いる {間|あいだ}は、つくえの {下|した}で {頭|あたま}を まもります。ゆれが {止|と}まってから、{出口|でぐち}を たしかめます。",
           textId: "Selama bergoyang, melindungi kepala di bawah meja. Setelah goyangan berhenti, memeriksa pintu keluar.",
           answer: "ok", tag: null,
@@ -45,7 +46,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d04", icon: "🏭🚶",
+          id: "dis-d04", image: "dis_d04.jpg", imageAlt: "ヘルメットをかぶって、工場の外を歩く人たち",
           text: "{工場|こうじょう}で {地震|じしん}です。ゆれが おさまってから、きめられた あつまる {場所|ばしょ}へ {行|い}きます。",
           textId: "Gempa di pabrik. Setelah goyangan reda, pergi ke tempat berkumpul yang ditentukan.",
           answer: "ok", tag: null,
@@ -56,7 +57,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: "集合場所・点呼・避難経路は会社ごとに確認する。機械を勝手に再起動しない。"
         },
         {
-          id: "dis-d03", icon: "🏭⚙️",
+          id: "dis-d03", image: "dis_d03.jpg", imageAlt: "ゆれている工場で、たなの間を走る人",
           text: "{工場|こうじょう}で {地震|じしん}です。きかいを {止|と}めに、ゆれて いる {中|なか}、たなの {間|あいだ}を {走|はし}って {行|い}きます。",
           textId: "Gempa di pabrik. Untuk mematikan mesin, berlari di antara rak selagi masih bergoyang.",
           answer: "dame", tag: "danger",
@@ -68,7 +69,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d05", icon: "🌊⬆️",
+          id: "dis-d05", image: "dis_d05.jpg", imageAlt: "海の近くで、さか道を上がる人たち",
           text: "{海|うみ}の {近|ちか}くで、{強|つよ}く ゆれました。けいほうを {待|ま}たないで、{高|たか}い {所|ところ}へ にげます。",
           textId: "Gempa kuat di dekat laut. Tanpa menunggu peringatan, mengungsi ke tempat tinggi.",
           answer: "ok", tag: null,
@@ -79,7 +80,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d06", icon: "🌊🎒",
+          id: "dis-d06", image: "dis_d06.jpg", imageAlt: "高い所にいる人たちからはなれて、海の近くの家のほうへ歩く人",
           text: "1{回目|かいめ}の つなみが {小|ちい}さかったので、にもつを とりに {家|いえ}に もどります。",
           textId: "Karena tsunami pertama kecil, kembali ke rumah untuk mengambil barang.",
           answer: "dame", tag: "danger",
@@ -91,7 +92,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d08", icon: "🌧️🏃",
+          id: "dis-d08", image: "dis_d08.jpg", imageAlt: "大雨の中、レインコートを着て、たてもののほうへ歩く人",
           text: "{大雨|おおあめ}です。{先|さき}に にげて、そのあと {会社|かいしゃ}に れんらくします。",
           textId: "Hujan lebat. Mengungsi lebih dulu, lalu menghubungi perusahaan.",
           answer: "ok", tag: null,
@@ -102,7 +103,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d07", icon: "🌧️📞",
+          id: "dis-d07", image: "dis_d07.jpg", imageAlt: "外は大雨で放送があり、へやでスマホを見ている人",
           text: "{大雨|おおあめ}で「にげて ください」と {放送|ほうそう}が ありました。{会社|かいしゃ}の {返事|へんじ}を {待|ま}ってから にげます。",
           textId: "Karena hujan lebat, ada pengumuman \"Silakan mengungsi\". Menunggu jawaban perusahaan dulu baru mengungsi.",
           answer: "dame", tag: "danger",
@@ -114,7 +115,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: "警報の名前・レベルの数字は扱わない（2026-12-10 坂井さん指示）。避難の情報が出ていなくても危険なら自分で判断。"
         },
         {
-          id: "dis-d10", icon: "❄️🌙",
+          id: "dis-d10", image: "dis_d10.jpg", imageAlt: "夜、エアコンがついたへやで、水を飲む人",
           text: "あつい {夜|よる}、エアコンを つけて、{水|みず}を {飲|の}んでから ねます。",
           textId: "Malam yang panas, menyalakan AC dan minum air sebelum tidur.",
           answer: "ok", tag: null,
@@ -125,7 +126,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d09", icon: "🥵💴",
+          id: "dis-d09", image: "dis_d09.jpg", imageAlt: "夜、エアコンが止まったへやで、あせをかいて、ねている人",
           text: "{寮|りょう}の へやが とても あついです。{電気代|でんきだい}を せつやくしたいので、エアコンを つけないで ねます。",
           textId: "Kamar asrama sangat panas. Karena ingin menghemat listrik, tidur tanpa menyalakan AC.",
           answer: "dame", tag: "danger",
@@ -137,7 +138,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: "シラバス９（節約のし過ぎは病気につながる。真夏にエアコンを使わず熱中症）。"
         },
         {
-          id: "dis-d11", icon: "🔥😴",
+          id: "dis-d11", image: "dis_d11.jpg", imageAlt: "雪の夜、火がついたストーブの近くで、ねている人",
           text: "{石油|せきゆ}ストーブを つけた まま ねます。",
           textId: "Tidur dengan kompor/pemanas minyak tanah tetap menyala.",
           answer: "dame", tag: "danger",
@@ -149,7 +150,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: "一酸化炭素は無色・無臭。電気式の暖房と燃料を燃やす暖房を区別して説明する。寮で禁止の暖房器具もある。"
         },
         {
-          id: "dis-d12", icon: "🔥🪟",
+          id: "dis-d12", image: "dis_d12.jpg", imageAlt: "ストーブがついたへやで、まどをあける人",
           text: "ストーブを つかう ときは、ときどき まどを あけて、{空気|くうき}を {入|い}れかえます。",
           textId: "Saat memakai pemanas, sesekali membuka jendela untuk mengganti udara.",
           answer: "ok", tag: null,
@@ -160,7 +161,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: ""
         },
         {
-          id: "dis-d14", icon: "🌡️📞",
+          id: "dis-d14", image: "dis_d14.jpg", imageAlt: "へやで、体温計を持って、電話をする人",
           text: "{熱|ねつ}が {下|さ}がりました。{仕事|しごと}に {行|い}く {前|まえ}に、{会社|かいしゃ}に {電話|でんわ}して そうだんします。",
           textId: "Demam sudah turun. Sebelum berangkat kerja, menelepon perusahaan untuk berkonsultasi.",
           answer: "ok", tag: null,
@@ -171,7 +172,7 @@ window.IJFA_THEMES.disaster = {
           teacherNote: "季節性インフルエンザに全国一律の出勤停止期間はない（シラバス３の「1週間出勤停止」は一律ではない）。職場が陰性証明を求めるのは望ましくない（厚労省）。"
         },
         {
-          id: "dis-d13", icon: "🌡️🏃",
+          id: "dis-d13", image: "dis_d13.jpg", imageAlt: "マスクをして、作業着で、へやを出る人",
           text: "39{度|ど}の {熱|ねつ}が {下|さ}がりました。{会社|かいしゃ}に {言|い}わないで、つぎの {日|ひ} すぐ {仕事|しごと}に {行|い}きます。",
           textId: "Demam 39 derajat sudah turun. Tanpa bilang ke perusahaan, besoknya langsung berangkat kerja.",
           answer: "dame", tag: "rule",

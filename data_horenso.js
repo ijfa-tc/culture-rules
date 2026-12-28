@@ -2,6 +2,7 @@
 // テーマ「ほうれんそう」の問題データ
 // ・形は data_dorm.js と同じ（OK／ダメ、えらぶ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は hrs_h01.jpg〜hrs_h14.jpg（ChatGPTで作成、900×600）
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // ・元の案：claude/quiz_draft_horenso_v1.md
 // =====================================================================
@@ -21,7 +22,7 @@ window.IJFA_THEMES.horenso = {
       description: "OKですか、ダメですか。よく {読|よ}んで、{考|かんが}えます。",
       questions: [
         {
-          id: "hrs-h01", icon: "📦🗑️",
+          id: "hrs-h01", image: "hrs_h01.jpg", imageAlt: "工場で、角がかけた部品をゴミばこに入れようとする人",
           text: "ふりょうひんを {作|つく}って しまいました。だれも {気|き}づいて いないので、だまって すてます。",
           textId: "Membuat barang cacat. Karena tidak ada yang sadar, diam-diam membuangnya.",
           answer: "dame", tag: "rule",
@@ -34,7 +35,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h02", icon: "📦🗣️",
+          id: "hrs-h02", image: "hrs_h02.jpg", imageAlt: "角がかけた部品をゆびさして、上司に見せる人",
           text: "ふりょうひんを {作|つく}って しまいました。すぐ {上司|じょうし}に {言|い}って、どこから わるいか、いっしょに {見|み}ます。",
           textId: "Membuat barang cacat. Segera memberi tahu atasan dan bersama-sama memeriksa mulai dari mana yang rusak.",
           answer: "ok", tag: null,
@@ -45,7 +46,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h03", icon: "👂🔁",
+          id: "hrs-h03", image: "hrs_h03.jpg", imageAlt: "はこと部品をゆびさして、上司と話す人",
           text: "しじを {聞|き}きました。「この {部品|ぶひん}を 10こ、Aの はこですね」と くりかえして たしかめます。",
           textId: "Mendengar instruksi. Mengulanginya untuk memastikan: \"Komponen ini 10 buah, ke kotak A, ya.\"",
           answer: "ok", tag: null,
@@ -56,7 +57,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h04", icon: "👂❓",
+          id: "hrs-h04", image: "hrs_h04.jpg", imageAlt: "上司が話していて、こまった顔でわらう人",
           text: "しじが はやくて、よく わかりませんでした。「はい」と {言|い}って、「たぶん こうだろう」と {思|おも}って やります。",
           textId: "Instruksinya cepat dan kurang paham. Menjawab \"Ya\" lalu mengerjakan dengan menebak \"mungkin begini\".",
           answer: "dame", tag: "rule",
@@ -68,7 +69,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h06", icon: "✅🗣️",
+          id: "hrs-h06", image: "hrs_h06.jpg", imageAlt: "つんだはこをゆびさして、上司に話す人",
           text: "{作業|さぎょう}が {終|お}わりました。{上司|じょうし}に「{終|お}わりました。つぎは {何|なに}を しますか」と {言|い}います。",
           textId: "Pekerjaan selesai. Berkata kepada atasan, \"Sudah selesai. Selanjutnya apa yang harus saya kerjakan?\"",
           answer: "ok", tag: null,
@@ -79,7 +80,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h05", icon: "✅📱",
+          id: "hrs-h05", image: "hrs_h05.jpg", imageAlt: "休けい室でスマホを見る人と、まどの向こうにいる上司",
           text: "{作業|さぎょう}が {終|お}わりました。{上司|じょうし}に {言|い}わないで、{休|きゅう}けい{室|しつ}で スマホを {見|み}て {待|ま}ちます。",
           textId: "Pekerjaan selesai. Tanpa memberi tahu atasan, menunggu sambil main HP di ruang istirahat.",
           answer: "dame", tag: "rule",
@@ -91,7 +92,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h07", icon: "🕒😓",
+          id: "hrs-h07", image: "hrs_h07.jpg", imageAlt: "夕方、上司に頭を下げて話す人。上司はうでを組んでいる",
           text: "{上司|じょうし}に「3{時|じ}までに」と {言|い}われましたが、まにあいません。{終|お}わってから「おくれました」と {言|い}います。",
           textId: "Atasan berkata \"sampai jam 3\", tetapi tidak akan sempat. Setelah selesai baru berkata, \"Saya terlambat.\"",
           answer: "dame", tag: "rule",
@@ -103,7 +104,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h08", icon: "🕑🗣️",
+          id: "hrs-h08", image: "hrs_h08.jpg", imageAlt: "昼、つくえの部品をゆびさして、上司に話す人",
           text: "まにあわないと わかったので、2{時|じ}に「あと 1{時間|じかん} かかります」と {上司|じょうし}に {言|い}います。",
           textId: "Karena tahu tidak akan sempat, pukul 2 berkata kepada atasan, \"Masih perlu 1 jam lagi.\"",
           answer: "ok", tag: null,
@@ -114,7 +115,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h10", icon: "📄🙋",
+          id: "hrs-h10", image: "hrs_h10.jpg", imageAlt: "事務所で、書類を持って、会社の人に見せる人",
           text: "{先|せん}ぱいの {休|やす}みと、{自分|じぶん}の {休|やす}みが ちがいます。けいやくしょを {持|も}って、{会社|かいしゃ}の {人|ひと}に {聞|き}きます。",
           textId: "Hari libur senior dan hari libur Anda berbeda. Membawa kontrak dan bertanya kepada orang perusahaan.",
           answer: "ok", tag: null,
@@ -125,7 +126,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: "シラバス４のQ&A（会社のカレンダー・自分の雇用条件書を確認）。"
         },
         {
-          id: "hrs-h09", icon: "💬💴",
+          id: "hrs-h09", image: "hrs_h09.jpg", imageAlt: "夜のへやで、家族とビデオ電話をする人。ふきだしに、やじるしとお金",
           text: "{先|せん}ぱいが「{来月|らいげつ}から きゅうりょうが {上|あ}がるよ」と {言|い}いました。{会社|かいしゃ}に たしかめないで、{家族|かぞく}に「きゅうりょうが {上|あ}がる」と {言|い}います。",
           textId: "Senior berkata, \"Mulai bulan depan gaji naik.\" Tanpa memastikan ke perusahaan, memberi tahu keluarga, \"Gaji akan naik.\"",
           answer: "dame", tag: "danger",
@@ -138,7 +139,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: "シラバス４の事例（雇用契約書を確認せず先輩の話をうのみにした）。"
         },
         {
-          id: "hrs-h11", icon: "💡🤫",
+          id: "hrs-h11", image: "hrs_h11.jpg", imageAlt: "部品のはこを動かす人と、うしろを向いている上司",
           text: "もっと はやく できる やり{方|かた}を {見|み}つけました。{上司|じょうし}に {言|い}わないで、やり{方|かた}を かえます。",
           textId: "Menemukan cara yang lebih cepat. Mengubah cara kerja tanpa memberi tahu atasan.",
           answer: "dame", tag: ["rule", "danger"],
@@ -150,7 +151,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h12", icon: "💡🗣️",
+          id: "hrs-h12", image: "hrs_h12.jpg", imageAlt: "部品のならべ方の図を、上司に見せて話す人",
           text: "もっと はやく できる やり{方|かた}を {見|み}つけました。「こう しても いいですか」と {上司|じょうし}に そうだんします。",
           textId: "Menemukan cara yang lebih cepat. Berkonsultasi kepada atasan, \"Bolehkah saya melakukannya seperti ini?\"",
           answer: "ok", tag: null,
@@ -161,7 +162,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h14", icon: "👤🗣️",
+          id: "hrs-h14", image: "hrs_h14.jpg", imageAlt: "角がかけた部品を、赤いわんしょうの人に見せる人。上司のいすにはだれもいない",
           text: "ミスを しました。{上司|じょうし}が いません。{近|ちか}くの リーダーに つたえて、あとで {上司|じょうし}にも {言|い}います。",
           textId: "Membuat kesalahan, tetapi atasan tidak ada. Menyampaikan kepada leader di dekat, lalu nanti juga memberi tahu atasan.",
           answer: "ok", tag: null,
@@ -172,7 +173,7 @@ window.IJFA_THEMES.horenso = {
           teacherNote: ""
         },
         {
-          id: "hrs-h13", icon: "🤏⏳",
+          id: "hrs-h13", image: "hrs_h13.jpg", imageAlt: "電話をしている上司を見ながら、角がかけた部品をつくえに置く人",
           text: "{小|ちい}さい ミスを しました。{上司|じょうし}は いそがしそうなので、{仕事|しごと}が {終|お}わってから {言|い}います。",
           textId: "Membuat kesalahan kecil. Karena atasan tampak sibuk, baru akan memberi tahu setelah kerja selesai.",
           answer: "dame", tag: "rule",

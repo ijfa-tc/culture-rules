@@ -2,6 +2,7 @@
 // テーマ「食事・ぶんか」の問題データ
 // ・形は data_dorm.js と同じ（OK／ダメ、◎○✖）
 // ・ふりがなは {漢字|かんじ} と書く
+// ・セット1の絵は cul_f01.jpg〜cul_f16.jpg（ChatGPTで作成、900×600）
 // ・teacherNote は先生用のメモ（生徒の画面には出ない）
 // ・元の案：claude/quiz_draft_culture_v1.md
 // ・宗教上の判断はしない。「たしかめる → わからなければ聞く → 自分で決める」と相談のしかたを教える
@@ -22,7 +23,7 @@ window.IJFA_THEMES.culture = {
       description: "OKですか、ダメですか。よく {読|よ}んで、{考|かんが}えます。",
       questions: [
         {
-          id: "cul-f01", icon: "🍵🥂",
+          id: "cul-f01", image: "cul_f01.jpg", imageAlt: "かんぱいする 3人。1人は お茶",
           text: "{会社|かいしゃ}の かんげいかいです。かんぱいは、お{茶|ちゃ}で します。",
           textId: "Acara penyambutan di perusahaan. Bersulang dengan teh.",
           answer: "ok", tag: null,
@@ -33,7 +34,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f02", icon: "🍺😣",
+          id: "cul-f02", image: "cul_f02.jpg", imageAlt: "先ぱいに お酒を すすめられて、こまった かおで 飲む 人",
           text: "「わたしは お{酒|さけ}を {飲|の}まない」と きめて います。でも、{先|せん}ぱいに「{一|いっ}ぱい だけ」と すすめられて、ことわれないで {飲|の}みます。",
           textId: "Anda sudah memutuskan \"saya tidak minum alkohol\". Tetapi senior menawarkan \"segelas saja\", dan Anda tidak bisa menolak lalu meminumnya.",
           answer: "dame", tag: null,
@@ -45,7 +46,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: "シラバス３・４（飲めないと強制はしない。個人の自由。断り方を練習する）。飲酒の強要はハラスメントになり得る。"
         },
         {
-          id: "cul-f04", icon: "🤐🍱",
+          id: "cul-f04", image: "cul_f04.jpg", imageAlt: "べんとうを 食べる 人たちの よこで、何も 食べないで いる 人",
           text: "{会社|かいしゃ}の {人|ひと}は、わたしが {食|た}べられない {物|もの}を {知|し}って いるはずだと {思|おも}って、{何|なに}も {言|い}いません。",
           textId: "Mengira orang perusahaan pasti tahu makanan yang tidak bisa Anda makan, jadi tidak bilang apa-apa.",
           answer: "dame", tag: null,
@@ -57,7 +58,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f03", icon: "🗣️🐷",
+          id: "cul-f03", image: "cul_f03.jpg", imageAlt: "上司に、ぶたにくと お酒に ✖を つけて つたえる 人",
           text: "{入社|にゅうしゃ}して すぐ、{上司|じょうし}に「ぶたにくと お{酒|さけ}が {入|はい}った {物|もの}は {食|た}べません」と つたえて おきます。",
           textId: "Segera setelah masuk kerja, memberi tahu atasan, \"Saya tidak makan makanan yang mengandung babi dan alkohol.\"",
           answer: "ok", tag: null,
@@ -68,7 +69,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f05", icon: "🍱❓",
+          id: "cul-f05", image: "cul_f05.jpg", imageAlt: "べんとうを 指さして、会社の 人に 聞く 人",
           text: "{会社|かいしゃ}の おべんとうです。{何|なに}が {入|はい}って いるか わからないので、{会社|かいしゃ}の {人|ひと}に「ぶたにくは {入|はい}って いますか」と {聞|き}きます。",
           textId: "Bento dari perusahaan. Karena tidak tahu isinya, bertanya kepada orang perusahaan, \"Apakah ada daging babi?\"",
           answer: "ok", tag: null,
@@ -79,7 +80,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f06", icon: "🍱🙈",
+          id: "cul-f06", image: "cul_f06.jpg", imageAlt: "べんとうの おかずを ふあんそうに 食べる 人",
           text: "{会社|かいしゃ}の おべんとうです。{何|なに}が {入|はい}って いるか わかりません。{聞|き}くのが はずかしいので、「たぶん だいじょうぶ」と {思|おも}って {食|た}べます。",
           textId: "Bento dari perusahaan, tidak tahu isinya. Karena malu bertanya, makan sambil berpikir \"mungkin tidak apa-apa\".",
           answer: "dame", tag: null,
@@ -91,7 +92,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: "豚肉・ゼラチンはアレルギー表示の「推奨」項目なので、表示がなくても入っていないとは言えない（電車・お店編と共通）。"
         },
         {
-          id: "cul-f08", icon: "🏭🚶",
+          id: "cul-f08", image: "cul_f08.jpg", imageAlt: "上司に 言わないで、作業場を 出て いく 人",
           text: "{仕事中|しごとちゅう}、おいのりの {時間|じかん}に なりました。{上司|じょうし}に {言|い}わないで、{作業|さぎょう}を はなれます。",
           textId: "Saat bekerja, waktu salat tiba. Meninggalkan pekerjaan tanpa memberi tahu atasan.",
           answer: "dame", tag: "rule",
@@ -103,7 +104,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: "シラバス６（仕事中の礼拝）。礼拝の時間を一律に与える法律上の義務はない。休憩と組み合わせる相談が現実的。"
         },
         {
-          id: "cul-f07", icon: "🕌🗓️",
+          id: "cul-f07", image: "cul_f07.jpg", imageAlt: "へやの すみで、マットの 上で おいのりする 人",
           text: "{休|きゅう}けい{時間|じかん}に、{会社|かいしゃ}の {人|ひと}と そうだんして きめた {場所|ばしょ}で おいのりします。",
           textId: "Pada jam istirahat, beribadah di tempat yang sudah disepakati dengan orang perusahaan.",
           answer: "ok", tag: null,
@@ -114,7 +115,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f09", icon: "📦🚜",
+          id: "cul-f09", image: "cul_f09.jpg", imageAlt: "そうこの 通路で おいのりする 人と、近づく フォークリフト",
           text: "おいのりの {場所|ばしょ}が ないので、そうこの {通路|つうろ}の はしで おいのりします。",
           textId: "Tidak ada tempat ibadah, jadi beribadah di pinggir lorong gudang.",
           answer: "dame", tag: "danger",
@@ -126,7 +127,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f10", icon: "💧🧽",
+          id: "cul-f10", image: "cul_f10.jpg", imageAlt: "せんめんじょの ゆかを ふく 人",
           text: "ウドゥの あと、せんめんじょの ゆかを ふいてから {出|で}ます。",
           textId: "Setelah wudu, mengelap lantai wastafel sebelum keluar.",
           answer: "ok", tag: null,
@@ -137,7 +138,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f11", icon: "💧🚽",
+          id: "cul-f11", image: "cul_f11.jpg", imageAlt: "ゆかを 水びたしの まま、トイレを 出て いく 人",
           text: "ウドゥの あと、トイレの ゆかが {水|みず}びたしの まま {出|で}ます。",
           textId: "Setelah wudu, keluar dari toilet dengan lantai masih basah kuyup.",
           answer: "dame", tag: "meiwaku",
@@ -149,7 +150,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: "シラバス４の事例（トイレの使い方）。"
         },
         {
-          id: "cul-f12", icon: "🌙📅",
+          id: "cul-f12", image: "cul_f12.jpg", imageAlt: "カレンダーを 見せて、上司に レバランの 休みを そうだんする 人",
           text: "レバランに {休|やす}みたいので、2か{月|げつ} {前|まえ}に、{上司|じょうし}に そうだんします。",
           textId: "Ingin libur saat Lebaran, jadi berkonsultasi dengan atasan 2 bulan sebelumnya.",
           answer: "ok", tag: null,
@@ -160,7 +161,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f14", icon: "🎆📸",
+          id: "cul-f14", image: "cul_f14.jpg", imageAlt: "おまつりで、とった しゃしんを 友だちに 見せる 人",
           text: "おまつりで、{友|とも}だちと しゃしんを とりました。SNSに のせる {前|まえ}に、{友|とも}だちに「のせても いい？」と {聞|き}きます。",
           textId: "Berfoto dengan teman di festival. Sebelum mengunggah ke media sosial, bertanya kepada teman, \"Boleh diunggah?\"",
           answer: "ok", tag: null,
@@ -171,7 +172,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f13", icon: "🌙👥",
+          id: "cul-f13", image: "cul_f13.jpg", imageAlt: "みんなで 休みを たのみに 来て、こまる 上司",
           text: "レバランは {大切|たいせつ}な {日|ひ}なので、インドネシア{人|じん}の みんなで {同|おな}じ {日|ひ}に {休|やす}みを {出|だ}しました。{会社|かいしゃ}に「{全員|ぜんいん}は こまる」と {言|い}われましたが、{休|やす}みます。",
           textId: "Karena Lebaran hari penting, semua orang Indonesia mengajukan libur di hari yang sama. Perusahaan bilang \"kalau semua libur, kami kesulitan\", tetapi tetap libur.",
           answer: "dame", tag: "rule",
@@ -183,7 +184,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: "シラバス６の事例。年休は目的を問わず取れるが、事業の正常な運営を妨げる場合は会社が時季を変えられる。"
         },
         {
-          id: "cul-f16", icon: "🍚🥢",
+          id: "cul-f16", image: "cul_f16.jpg", imageAlt: "ちゃわんを 手に もって 食べる 人",
           text: "ごはんの ちゃわんを {手|て}に もって {食|た}べます。",
           textId: "Makan sambil memegang mangkuk nasi.",
           answer: "ok", tag: null,
@@ -194,7 +195,7 @@ window.IJFA_THEMES.culture = {
           teacherNote: ""
         },
         {
-          id: "cul-f15", icon: "🎒📸",
+          id: "cul-f15", image: "cul_f15.jpg", imageAlt: "学校から 帰る 子どもを、スマホで とる 人",
           text: "{学校|がっこう}から {帰|かえ}る {日本|にほん}の {子|こ}どもが かわいいので、しゃしんを とります。",
           textId: "Anak-anak Jepang yang pulang sekolah terlihat lucu, jadi memotret mereka.",
           answer: "dame", tag: "danger",
